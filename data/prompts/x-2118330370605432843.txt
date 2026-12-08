@@ -1,0 +1,45 @@
+{
+ "shot": {
+ "composition": "Extreme close-up on mouth, lips, banana, hands, and eyes, 90mm macro lens, tripod-mounted, very shallow depth of field",
+ "camera_motion": "mostly static with a slow subtle push-in as she bites and a slight micro-tilt following the juice and facial reaction",
+ "frame_rate": "30fps",
+ "film_grain": "clean digital with soft natural LUT"
+ },
+ "subject": {
+ "description": "young woman with shoulder-length wavy auburn hair, olive skin, defined eyebrows, no freckles, natural makeup",
+ "wardrobe": "plain white t-shirt, translucent fingerless gloves",
+ "character_consistency": "starts calm and curious, then reacts to the huge bite with slightly widened eyes, raised brows, a soft smile turning into focused chewing, minor cheek puff, and a small juice drip reaction"
+ },
+ "scene": {
+ "location": "minimalist white studio with soft daylight-style lighting and a clean light wood surface",
+ "time_of_day": "afternoon",
+ "environment": "simple setup with a small white plate, faint banana mist in the air"
+ },
+ "visual_details": {
+ "action": "she holds a giant oversized ripe banana (roughly 4x normal size, nearly the length of her forearm) with both gloved hands, brings it close to her mouth, takes a large firm bite into the soft flesh, juice and pulp spray lightly, she chews slowly while her face shows mild surprise then satisfaction, a thin drip runs down her chin, and she pauses with a slightly puffed cheek and amused expression",
+ "props": "blue binaural-style microphone positioned near the mouth, small white plate, one enormous glossy yellow banana with slight brown spots",
+ "physics": "realistic soft banana flesh yielding under the bite, juicy pulp bursting, creamy juice dripping and running, small pieces sticking to lips and gloves, slight stretch of the peel, the massive size making the bite feel exaggerated and heavy"
+ },
+ "cinematography": {
+ "lighting": "soft frontal key light with gentle highlights on the wet banana surface, juice droplets, and eyes",
+ "tone": "intimate, playful, sensory and reactive",
+ "color_palette": "bright yellow banana, white background, natural olive skin tones, clear juice highlights"
+ },
+ "audio": {
+ "dialogue": null,
+ "primary_sounds": "soft but firm bite into banana flesh, juicy squish and mild crunch of the peel edge, wet chewing, soft lip smacking",
+ "ambient": "quiet studio room tone",
+ "environmental_details": "light breathing, faint juice drip sounds, soft satisfied hum",
+ "music": "none",
+ "technical_effects": "binaural / close-mic 3D audio emphasizing mouth, banana texture, and moisture sounds"
+ },
+ "style": {
+ "visual_aesthetic": "minimalist cinematic realism, ASMR-focused",
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "duration": "10 seconds"
+ },
+ "notes": {
+ "context": "Playful giant-banana ASMR concept highlighting the oversized bite, light juice spray, and visible mild facial reaction with a touch of amusement."
+ }
+}

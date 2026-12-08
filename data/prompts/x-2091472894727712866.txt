@@ -1,0 +1,36 @@
+Create a 10s vertical 9:16 premium fast-food TVC, ultra-realistic 8K, cinematic food photography, no visible people, hands only when necessary. Same potato followed through transformation.
+
+CONCEPT: “FROM POTATO → TO GOLDEN CRUNCH”
+RAW → SLICE → SEASON → FRY → GOLDEN → CRISP → HERO
+
+01 | 0–1.2s — RAW
+Fresh whole potato rolls onto dark stone surface, natural skin texture and moisture visible. 100mm macro, fast push-in.
+
+02 | 1.2–2.4s — SLICE
+Potato rapidly transforms into perfectly thin slices, knife cutting through with realistic texture. 85mm macro, dynamic tracking.
+
+03 | 2.4–3.6s — SEASON
+Fine seasoning rains over potato slices, particles suspended dramatically in warm light. 100mm macro, slow motion.
+
+04 | 3.6–5s — FRY
+Seasoned slices drop into hot oil, explosive bubbles surround them, steam and droplets captured in high-speed slow motion. 50mm macro.
+
+05 | 5–6.3s — GOLDEN
+Pale potato slices transform into rich golden crispy chips, bubbling edges and tiny blistered textures visible. 100mm macro, rotating match cut.
+
+06 | 6.3–7.5s — CRISP
+Fresh chip lifted from fryer, oil droplets falling, one edge cracks naturally revealing thin crunchy layers. 100mm macro, slow-motion pull-up.
+
+07 | 7.5–9s — HERO
+Pile of golden crispy chips lands into a premium bowl, crumbs falling naturally around it. Smooth dolly-in, shallow depth of field.
+
+08 | 9–10s — PACKSHOT
+Premium branded chips bowl centered against dark cinematic background, warm golden rim light, crisp texture dominating frame. Text: “FROM POTATO → TO CRUNCH.”
+
+CAMERA: Macro, high-speed, push-in, tracking, rack focus, slow motion, match cuts, smooth dolly.
+
+STYLE: Premium global snack-food commercial, warm golden lighting, rich shadows, realistic potato texture, seasoning particles, oil bubbles, steam, ultra-crispy surface.
+
+NEGATIVE: No faces, restaurant, CGI-looking food, burnt chips, excessive oil, impossible physics, floating food, distorted potatoes, duplicate objects, deformed packaging, wrong branding, blurry food.
+
+OUTPUT: One professional 8-panel 9:16 storyboard sheet showing seamless transformation from raw potato to irresistible crispy chips.

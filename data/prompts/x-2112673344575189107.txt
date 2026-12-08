@@ -1,0 +1,21 @@
+Animate this Prompt storyboard image sequence, following key beats exactly in order from top to bottom, left to right. 5 seconds on the first image, followed by a sudden transition to the next image for 5 seconds.
+Theme:
+A high-fashion editorial storytelling collage featuring a dramatic transition from soft morning daylight to a high-contrast crimson-lit silhouette.
+
+Subject:
+A 24-year-old woman of European and Mediterranean descent with a sculpted hourglass figure. She is positioned within an ornate walnut wood doorframe of a Parisian apartment, shown in two chronological stages: a casual morning arrival and a dramatic backlit transformation.
+
+Person · Expression:
+The subject features a sharp jawline, high cheekbones, and full, natural lips. In the daylight panel, she has almond-shaped hazel eyes and a confident, relaxed expression. Her hair is styled in voluminous 90s blowout waves in dark honey blonde. In the second panel, her features are obscured by deep shadow, focusing on the profile and the red rim light catching the strands of her hair.
+
+Clothing · Pose:
+In the first panel, she wears an oversized ivory cashmere zip-up hoodie unzipped and draped off her shoulders, paired with a black lace bralette and low-slung heather grey sweatpants. She leans casually against the doorframe with one hip cocked and hands on her lapels. In the second panel, she is dressed in a form-fitting black bodysuit that creates a clean, anatomical outline. Her pose is identical but more pronounced to emphasize the silhouette against the light.
+
+Background · Light:
+The setting is a luxury interior with dark walnut trim and herringbone oak floors. The left panel is illuminated by soft, 4500K natural window light creating gentle shadows and highlights on the skin. The right panel features extreme chiaroscuro lighting; a powerful 1000W crimson red spotlight positioned behind the subject transforms the doorway into a saturated ruby-red backdrop, casting the subject into a pitch-black silhouette.
+
+Composition · Camera:
+A horizontal 16:9 two-panel side-by-side collage. The camera is at eye-level, centered on the doorway which acts as a vertical anchor for both frames. The shot is a medium full-body view with a shallow depth of field (f/2.8) to keep the subject in razor-sharp focus while softening the architectural background.
+
+Texture · Style:
+Digital full-frame photography style with hyper-realistic detail. Panel one emphasizes tactile textures like cashmere knit, delicate lace, and skin pores. Panel two focuses on optical effects including red rim lighting, light diffraction around the body’s contours, and organic 35mm film grain. The overall aesthetic is a polished, high-fashion editorial inspired by cinematic chiaroscuro.

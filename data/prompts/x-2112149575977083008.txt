@@ -1,0 +1,45 @@
+{
+ "shot": {
+ "composition": "Extreme close-up on mouth, lips, jalapeño, and eyes, 90mm macro lens, tripod-mounted, very shallow depth of field",
+ "camera_motion": "mostly static with a slow subtle push-in as she bites and a slight micro-tilt following the juice and facial reaction",
+ "frame_rate": "30fps",
+ "film_grain": "clean digital with soft natural LUT"
+ },
+ "subject": {
+ "description": "young woman with shoulder-length wavy auburn hair, olive skin, defined eyebrows, no freckles, natural makeup",
+ "wardrobe": "plain white t-shirt, translucent fingerless gloves",
+ "character_consistency": "starts calm, then visibly reacts to the heat with squinting eyes, furrowed brows, watery eyes, slight nose scrunch, and a tight grimace"
+ },
+ "scene": {
+ "location": "minimalist white studio with soft daylight-style lighting and a clean light wood surface",
+ "time_of_day": "afternoon",
+ "environment": "simple setup with a small white plate, faint chili oil mist in the air"
+ },
+ "visual_details": {
+ "action": "she holds a whole raw green jalapeño with gloved hands, brings it close to her mouth, bites firmly into the flesh and seeds, juice and chili oil spray and drip down her chin and fingers, she chews slowly while her face tightens from the heat, eyes water, and she briefly pauses with a watery-eyed expression",
+ "props": "blue binaural-style microphone positioned near the mouth, small white plate, one whole glossy green jalapeño",
+ "physics": "realistic jalapeño skin and flesh resistance, juicy pulp bursting, oil and juice dripping and running, slight seeds and pulp on lips and gloves"
+ },
+ "cinematography": {
+ "lighting": "soft frontal key light with gentle highlights on the wet jalapeño surface, juice droplets, and teary eyes",
+ "tone": "intimate, slightly uncomfortable, sensory and reactive",
+ "color_palette": "bright green jalapeño, white background, natural olive skin tones, clear oil and juice highlights"
+ },
+ "audio": {
+ "dialogue": null,
+ "primary_sounds": "crisp bite into jalapeño skin and flesh, juicy squirt and pulp tearing, wet chewing, soft lip smacking, faint sniffle",
+ "ambient": "quiet studio room tone",
+ "environmental_details": "light breathing, faint juice drip sounds, soft watery sniffle",
+ "music": "none",
+ "technical_effects": "binaural / close-mic 3D audio emphasizing mouth, jalapeño texture, and moisture sounds"
+ },
+ "style": {
+ "visual_aesthetic": "minimalist cinematic realism, ASMR-focused",
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "duration": "10 seconds"
+ },
+ "notes": {
+ "context": "Awkward raw-jalapeño ASMR concept highlighting the intense bite, juice and oil spray, and visible spicy facial reaction with watery eyes."
+ }
+}

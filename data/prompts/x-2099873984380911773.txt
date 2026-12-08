@@ -1,0 +1,1 @@
+Use the image as the first frame, then make it transform into a lady wearing a dress that looks like the first image.

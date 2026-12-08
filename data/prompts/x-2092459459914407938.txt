@@ -1,0 +1,65 @@
+{
+  "project_title": "Arctic Wonder - 10s Viral Cut",
+  "duration_seconds": 10,
+  "style": "Ultra-realistic cinematic travel documentary, National Geographic quality, photorealistic 4K HDR",
+  "consistency_lock": {
+    "subject": "Same young woman throughout — identical face, hairstyle, body proportions, and outfit in every shot",
+    "outfit": "Premium ivory-white padded expedition coat, knitted winter cap, matching gloves, fitted winter pants, rugged closed snow boots"
+  },
+  "scenes": [
+    {
+      "timestamp": "0-2.5s",
+      "title": "THE HOOK",
+      "shot": "Epic low aerial drone racing over frozen mountains and ice fields, snow crystals exploding through air",
+      "action": "Camera dives down toward woman walking through deep powder snow",
+      "expression": "She looks at camera with genuine awe — 'I can't believe I'm here'",
+      "transition": "Cinematic wind gust creates whiteout-to-reveal transition"
+    },
+    {
+      "timestamp": "2.5-5s",
+      "title": "UNEXPECTED DISCOVERY",
+      "shot": "85mm cinematic close-up, rack focus from her eyes to background",
+      "action": "She stops suddenly; polar bear cub emerges from a snowbank, penguins waddle naturally nearby",
+      "expression": "Gasps with delight, kneels carefully in snow",
+      "wildlife_notes": "Calm, realistic, natural animal behavior only — no anthropomorphism"
+    },
+    {
+      "timestamp": "5-7.5s",
+      "title": "VIRAL WOW MOMENT",
+      "shot": "120fps-style slow motion, transitioning into 360° cinematic orbit",
+      "action": "She laughs and tosses a handful of powder into the air; snow particles sparkle in golden sunlight breaking through clouds",
+      "background": "Mountains, cub, and penguins remain visible during orbit"
+    },
+    {
+      "timestamp": "7.5-10s",
+      "title": "EPIC FINAL REVEAL",
+      "shot": "Reverse crane + drone pullback, ultra-smooth, continuously expanding frame",
+      "action": "She sits smiling in the snow; animals remain naturally in the distance",
+      "final_frame": "360° aerial reveal — woman becomes a tiny figure in an endless untouched Arctic panorama with drifting snowstorms and glowing winter light",
+      "emotional_target": "This looks impossible… but it's real."
+    }
+  ],
+  "visual_quality_tags": [
+    "photorealistic 4K HDR",
+    "physically accurate snow and volumetric atmosphere",
+    "realistic fur and feather detail",
+    "individual snow particle rendering",
+    "realistic footprints",
+    "natural cold-weather lighting",
+    "cinematic depth of field",
+    "realistic lens flares",
+    "smooth drone cinematography",
+    "seamless match cuts",
+    "rack focus",
+    "slow motion with natural motion blur",
+    "premium Hollywood-grade cinematography",
+    "immersive scale"
+  ],
+  "negative_prompts": [
+    "inconsistent face/outfit between shots",
+    "unrealistic or cartoonish animal behavior",
+    "flat lighting",
+    "low detail snow texture",
+    "jittery or unstable camera movement"
+  ]
+}

@@ -1,0 +1,1 @@
+Add VFX and graphics for different parts of the car, highlighting them in neon with accurate text. The camera should move quickly to zoom in and out to each part with perfect transitions and slow motion. The car brand name is: "Epico".

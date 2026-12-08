@@ -1,0 +1,10 @@
+Create a 10-second ultra-photorealistic taxi commercial, vertical 9:16, following the storyboard. Continuous first-person POV, only masculine hands in matte-black gloves. Same modern city street, bright sunlight, deep clear blue sky, dry asphalt, hard natural shadows, 24–28mm lens.
+0–1.2s — White Economy Taxi stands ahead. Right hand prepares to swipe.
+1.2–2.4s — Fast right-to-left hand swipe. Economy physically rolls sideways left and exits frame, wheels rotating, realistic inertia and motion blur.
+2.4–3.6s — Silver Comfort Taxi rolls in from the right and brakes exactly in front, suspension naturally settles.
+3.6–4.8s — Second swipe: Comfort rolls left while graphite Business Taxi enters from the right and stops center.
+4.8–6.0s — Third swipe: Business exits left, glossy black Premium Taxi rolls in from the right and stops.
+6.0–7.2s — Hand starts another swipe but suddenly stops mid-air, choosing Premium.
+7.2–8.5s — Camera approaches Premium; gloved hand reaches for the rear door handle.
+8.5–10s — Hand opens the rear door, revealing a clean luxurious cream-leather interior.
+Cars must move physically, never teleport or morph. Real wheel rotation, tire grip, suspension, body inertia, braking, reflections and contact shadows. Keep white → silver → graphite → black progression and perfect location/light continuity. No UI, portals, glow, particles, magic or futuristic VFX. Premium automotive commercial, realistic physics, subtle POV camera shake.

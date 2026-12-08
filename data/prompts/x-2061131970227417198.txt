@@ -1,0 +1,3 @@
+Keep the face exactly as in the source video. Pure black background, illuminated only by the HUD. Minimalist futuristic AI interface made of separate floating holographic elements eye-tracking rings, biometric markers, neural data, reticles, and micro visualizers. No borders, no frames, no panels, no screen edges. UI responds to eye movement and blinking with smooth intelligent animations. Transparent holograms, subtle cyan-white glow, realistic eye reflections, shallow depth of field, photorealistic, clean, elegant, uncluttered futuristic operating system.
+
+For best results record yourself in dark with only screen light.

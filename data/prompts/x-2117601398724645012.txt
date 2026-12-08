@@ -1,0 +1,45 @@
+{
+ "shot": {
+ "composition": "Extreme close-up on mouth, lips, onion, and eyes, 90mm macro lens, tripod-mounted, very shallow depth of field",
+ "camera_motion": "mostly static with a slow subtle push-in as she bites and a slight micro-tilt following the juice and facial reaction",
+ "frame_rate": "30fps",
+ "film_grain": "clean digital with soft natural LUT"
+ },
+ "subject": {
+ "description": "young woman with shoulder-length wavy auburn hair, olive skin, defined eyebrows, no freckles, natural makeup",
+ "wardrobe": "plain white t-shirt, translucent fingerless gloves",
+ "character_consistency": "starts calm, then visibly reacts to the sharp pungency with tightly squinted eyes, furrowed brows, watery eyes, strong nose scrunch, pursed lips, and a tight grimace"
+ },
+ "scene": {
+ "location": "minimalist white studio with soft daylight-style lighting and a clean light wood surface",
+ "time_of_day": "afternoon",
+ "environment": "simple setup with a small white plate, faint onion mist in the air"
+ },
+ "visual_details": {
+ "action": "she holds a whole raw red onion with gloved hands, brings it close to her mouth, bites firmly into the layered flesh, juice and bits spray and drip down her chin and fingers, she chews slowly while her face tightens from the intensity, eyes water heavily, nose wrinkles, and she briefly pauses with a watery-eyed, grimacing expression",
+ "props": "blue binaural-style microphone positioned near the mouth, small white plate, one whole glossy red onion",
+ "physics": "realistic onion skin and layered flesh resistance, juicy pulp bursting, oil and juice dripping and running, slight pieces on lips and gloves"
+ },
+ "cinematography": {
+ "lighting": "soft frontal key light with gentle highlights on the wet onion surface, juice droplets, and teary eyes",
+ "tone": "intimate, slightly uncomfortable, sensory and reactive",
+ "color_palette": "deep purple-red onion, white background, natural olive skin tones, clear juice highlights"
+ },
+ "audio": {
+ "dialogue": null,
+ "primary_sounds": "crisp bite into onion layers and flesh, juicy squirt and crunching, wet chewing, soft lip smacking, faint sniffle",
+ "ambient": "quiet studio room tone",
+ "environmental_details": "light breathing, faint juice drip sounds, soft watery sniffle",
+ "music": "none",
+ "technical_effects": "binaural / close-mic 3D audio emphasizing mouth, onion texture, and moisture sounds"
+ },
+ "style": {
+ "visual_aesthetic": "minimalist cinematic realism, ASMR-focused",
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "duration": "10 seconds"
+ },
+ "notes": {
+ "context": "Awkward raw-onion ASMR concept highlighting the intense bite, juice spray, and visible pungent facial reaction with watery eyes and nose scrunch."
+ }
+}

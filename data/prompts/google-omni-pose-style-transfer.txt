@@ -1,0 +1,1 @@
+Apply the pose and motion from input video to provided character from this image. Apply style from image reference to the new video

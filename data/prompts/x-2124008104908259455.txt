@@ -1,0 +1,75 @@
+{
+  "type": "video_prompt",
+  "duration": "10 seconds",
+  "aspect_ratio": "16:9",
+  "resolution": "4K",
+  "style": "ultra-photorealistic cinematic miniature diorama",
+  "camera": {
+    "style": "macro tilt-shift photography",
+    "depth_of_field": "very shallow",
+    "focus": "precise miniature-scale focus with realistic bokeh",
+    "movement": "smooth cinematic camera motion"
+  },
+  "environment": {
+    "surface": "real wooden workshop table",
+    "world": "handcrafted physical miniature model",
+    "materials": "believable miniature textures, realistic imperfections, authentic scale"
+  },
+  "main_subject": "a tiny living miniature world manipulated by a giant realistic human hand",
+  "timeline": [
+    {
+      "time": "0-2s",
+      "scene": "Macro close-up of a dull gray miniature city street. Tiny people are frozen mid-walk and miniature cars are completely stopped. A giant realistic human hand enters from the right holding a small glass dropper filled with glowing liquid gold.",
+      "action": "One glowing golden drop falls from the dropper in slow motion and strikes the miniature street, creating a subtle soft shockwave.",
+      "camera": "Extreme macro close-up with shallow depth of field."
+    },
+    {
+      "time": "2-4s",
+      "scene": "The golden liquid spreads across the miniature street like living light.",
+      "action": "Gray buildings rapidly bloom into warm colorful shops. Tiny neon signs flicker on. Miniature cars begin moving naturally and tiny people come alive, laughing, walking and interacting.",
+      "camera": "Slow cinematic push-in following the spreading golden light."
+    },
+    {
+      "time": "4-6s",
+      "scene": "The giant hand gently tilts the wooden table.",
+      "action": "The miniature city street rolls and folds like a physical paper map, transforming seamlessly into a tiny mountain village. Pine trees pop up one by one from the ground. A miniature river naturally carves through the valley with realistic flowing-water physics.",
+      "camera": "Smooth tracking movement following the transformation."
+    },
+    {
+      "time": "6-8s",
+      "scene": "The completed miniature mountain village glows beneath a cloudy sky.",
+      "action": "The giant fingertip slowly drags across the sky above the village. Dark storm clouds peel away as a warm glowing sunset spills across the mountains. Tiny fireflies appear and miniature lanterns gradually illuminate rooftops.",
+      "camera": "Gentle cinematic upward movement transitioning from the fingertip to the glowing sunset."
+    },
+    {
+      "time": "8-10s",
+      "scene": "The camera rapidly pulls backward in one continuous smooth cinematic movement.",
+      "action": "The entire miniature world is revealed to be contained inside a transparent glass jar sitting on the wooden workshop table. The giant realistic hand places and screws the lid onto the jar while the tiny village lights continue glowing warmly inside.",
+      "camera": "Fast but smooth pull-back ending on a locked-off hero shot of the glowing glass jar."
+    }
+  ],
+  "lighting": {
+    "style": "cinematic volumetric lighting",
+    "effects": [
+      "warm golden glow",
+      "soft volumetric light rays",
+      "realistic reflections",
+      "natural shadows",
+      "subtle atmospheric haze"
+    ]
+  },
+  "hand_details": {
+    "appearance": "photorealistic human hand",
+    "skin": "visible pores, fine wrinkles, natural skin texture",
+    "interaction": "physically believable contact with the miniature environment",
+    "scale": "clearly gigantic compared to the miniature world"
+  },
+  "motion": {
+    "style": "smooth, satisfying, seamless transitions",
+    "physics": "realistic miniature-scale physics",
+    "feel": "ASMR-like satisfying motion"
+  },
+  "final_frame": {
+    "subject": "glowing miniature world inside a transparent glass jar",
+    "composition": "hero macro shot on the wooden workshop table",
+    "hold": "brief cinematic hold",

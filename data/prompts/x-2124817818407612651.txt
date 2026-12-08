@@ -1,0 +1,66 @@
+{
+ "duration": "15 seconds",
+ "aspect_ratio": "16:9",
+ "style": "ultra-photorealistic cinematic surrealism with soft volumetric lighting",
+ "camera": {
+ "style": "smooth floating drone-like cinematography mixed with intimate macro shots",
+ "depth_of_field": "shallow to medium with creamy bokeh",
+ "movement": "slow elegant orbits and gentle push-ins"
+ },
+ "environment": {
+ "setting": "vast empty salt flat under a twilight sky that slowly shifts colors",
+ "atmosphere": "thin mist, floating dust particles, subtle heat haze"
+ },
+ "main_subject": "a single glowing geometric crystal that grows and transforms the barren landscape",
+ "timeline": [
+ {
+ "time": "0-3s",
+ "scene": "Wide shot of an endless white salt flat at blue hour. A tiny luminous crystal rests alone in the center.",
+ "action": "The crystal begins to pulse with soft cyan light. Fine cracks of light spread outward across the salt surface like growing roots.",
+ "camera": "Slow high-angle orbit around the crystal."
+ },
+ {
+ "time": "3-6s",
+ "scene": "The glowing roots rise from the ground and form translucent geometric towers and arches.",
+ "action": "Crystal structures rapidly assemble into an elegant, impossible city of pure light and glass. Soft aurora-like ribbons of color flow between the towers.",
+ "camera": "Smooth descending push-in through the forming structures."
+ },
+ {
+ "time": "6-10s",
+ "scene": "The crystalline city fully materializes and comes alive with internal light patterns.",
+ "action": "Tiny luminous figures made of pure energy begin walking along the glass bridges. One large central spire opens like a flower, releasing floating orbs of light that drift upward.",
+ "camera": "Gentle forward tracking shot at human height through the glowing streets."
+ },
+ {
+ "time": "10-13s",
+ "scene": "The entire city begins to dissolve gracefully.",
+ "action": "Structures break into thousands of floating crystal fragments that rise and rearrange into a massive, slowly rotating geometric mandala in the sky.",
+ "camera": "Pulling back and tilting upward to follow the ascending fragments."
+ },
+ {
+ "time": "13-15s",
+ "scene": "Final wide shot of the empty salt flat at night.",
+ "action": "The last fragments of light merge into a single bright star that hangs above the horizon. The landscape is once again empty and silent, with only faint glowing residual lines on the salt.",
+ "camera": "Locked wide establishing shot with a very slow upward tilt."
+ }
+ ],
+ "lighting": {
+ "style": "cinematic volumetric and bioluminescent",
+ "effects": [
+ "soft cyan and magenta glows",
+ "god rays through crystal structures",
+ "subtle lens flares",
+ "natural twilight ambient light transitioning to night"
+ ]
+ },
+ "motion": {
+ "style": "smooth, ethereal, and weightless",
+ "physics": "light and crystal growth with elegant, almost liquid movement",
+ "feel": "dreamlike and contemplative"
+ },
+ "final_frame": {
+ "subject": "vast empty salt flat under a starry sky with one bright new star",
+ "composition": "wide cinematic establishing shot",
+ "hold": "brief peaceful hold"
+ }
+}

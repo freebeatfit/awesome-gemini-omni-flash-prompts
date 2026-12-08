@@ -1,0 +1,45 @@
+{
+ "shot": {
+ "composition": "Extreme close-up on mouth, lips, eyes, and the chili, 90mm macro lens, tripod-mounted, very shallow depth of field",
+ "camera_motion": "mostly static with a slow subtle push-in as she bites and a slight micro-tilt following the oil, juice, and falling tears",
+ "frame_rate": "30fps",
+ "film_grain": "clean digital with soft natural LUT"
+ },
+ "subject": {
+ "description": "young woman with dark hair pulled back, light freckles, natural makeup",
+ "wardrobe": "plain black t-shirt, translucent fingerless gloves",
+ "character_consistency": "starts calm, then her expression shifts to intense discomfort: eyes tightly squinted and watering heavily, tears streaming and falling from both eyes down her cheeks, brows deeply furrowed, mouth open in a strained grimace with lips pulled back, face flushed and tense from the burning heat"
+ },
+ "scene": {
+ "location": "minimalist white studio with soft daylight-style lighting and a clean wooden surface",
+ "time_of_day": "afternoon",
+ "environment": "simple setup with a small white plate, faint chili oil mist in the air"
+ },
+ "visual_details": {
+ "action": "she holds a whole fresh red hot chili pepper with gloved hands, brings it close to her mouth, bites firmly into the flesh, juice and chili oil squirt and drip down her chin and fingers, she chews slowly while her face tightens from the heat, tears form and fall from both eyes in visible streams down her cheeks, then she sucks the remaining juice with a strained expression",
+ "props": "blue binaural-style microphone positioned near the mouth, small white plate, one whole bright red chili pepper",
+ "physics": "realistic chili skin resistance, juicy flesh bursting, oil and juice dripping and running, slight pulp and oil on lips and gloves, clear tear droplets forming at the corners of both eyes and falling down the cheeks"
+ },
+ "cinematography": {
+ "lighting": "soft frontal key light with gentle highlights on the wet chili surface, oil droplets, and tear streams",
+ "tone": "intimate, slightly uncomfortable, sensory and reactive",
+ "color_palette": "vivid red chili, white background, natural skin tones, clear oil and tear highlights"
+ },
+ "audio": {
+ "dialogue": null,
+ "primary_sounds": "crisp bite into the chili, juicy squirt and flesh tearing, wet chewing, soft sucking of juice, subtle lip smacking",
+ "ambient": "quiet studio room tone",
+ "environmental_details": "light breathing, faint juice drip sounds, occasional soft swallow, slight audible reaction to the heat",
+ "music": "none",
+ "technical_effects": "binaural / close-mic 3D audio emphasizing mouth and juice sounds"
+ },
+ "style": {
+ "visual_aesthetic": "minimalist cinematic realism, ASMR-focused",
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "duration": "10 seconds"
+ },
+ "notes": {
+ "context": "Awkward intense heat ASMR concept highlighting the firm bite into a raw hot chili, oil spray, and strong facial reaction with tears streaming from both eyes due to the extreme spiciness."
+ }
+}

@@ -1,0 +1,19 @@
+Create a 12-cut motion-graphics spot in 16:9, 24fps, exactly 15s. Theme: Chinese tea ceremony, modern oriental design.
+This film is 80% bold graphic design in motion and 20% object action.
+Palette: ink black, rice-paper white, vermilion red, muted gold. Style: modern Chinese minimalism — ink-wash textures meet flat geometric shapes; red seal stamps are the transition device.
+CUT 01 | 0.0-1.2s - White void. A single giant Chinese character 「茶」 brush-strokes itself into existence, ink bleeding at the edges.
+CUT 02 | 1.2-2.4s - Hard cut: a vermilion circle expands from center; the character punches through it in white.
+CUT 03 | 2.4-3.6s - Top-down teacup on black; steam rises and morphs into flowing ink ribbons.
+CUT 04 | 3.6-5.0s - Ink ribbons snap into a horizontal row of geometric tea leaves sliding left on beat.
+CUT 05 | 5.0-6.2s - Giant 「静」 in muted gold on black; snap zoom onto the final brush stroke.
+CUT 06 | 6.2-7.6s - Teapot silhouette pours; the pour-line becomes a vermilion diagonal splitting the frame.
+CUT 07 | 7.6-9.0s - Split frame: ink mountains left, flat vermilion right; a white teacup slides along the divide.
+CUT 08 | 9.0-10.4s - A red seal stamp SLAMS down with frame shake, revealing 「回甘」 in white inside the seal.
+CUT 09 | 10.4-11.8s - Rapid-fire alternation: three tea leaves, three geometric shapes, on beat.
+CUT 10 | 11.8-13.0s - All elements collapse into one spinning ink circle.
+CUT 11 | 13.0-14.0s - The circle resolves into the teacup; one drop falls; slow-motion ripple.
+CUT 12 | 14.0-15.0s - End card: 「茶」 large, small English "TEA — est. in stillness" below, red seal bottom-right, hold.
+Typography rule: every character is fully readable for at least 12 frames before anything overlaps it. Use as few Chinese characters as possible, large size only.
+Editing: hard cuts on beat, graphic matches, snap zooms, ink-splash wipes.
+Audio: guzheng pluck + modern percussion; SFX locked to cuts (brush swoosh, seal slam, water drop).
+DO NOT: extra glyphs, misspelled or deformed hanzi, rainbow gradients, 3D bevel text, photoreal footage, added characters.

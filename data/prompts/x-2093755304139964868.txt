@@ -1,0 +1,29 @@
+Use @[char ref] as the sole character reference. Preserve her exact identity, facial features, anatomy, hairstyle, outfit, accessories, proportions, colors, and anime rendering style throughout the entire video. Ignore the reference background. Do not add, remove, replace, or redesign any accessory or garment.
+
+Create a 10-second emotional anime fashion film in one continuous, physically unbroken shot. No cuts, hidden cuts, camera teleportation, or scene changes.
+
+The setting is a minimalist white cyclorama with hard frontal fashion strobes, sharp side rim light, faint haze, polished floor reflections, one satin sheet, and scattered photographic contact sheets. Choreograph the movement to 128 BPM. Each pose lands in a sharp, readable lock synchronized with a strobe pulse and camera-shutter click. Between locks, both the performer and camera accelerate fluidly; at every lock, the camera brakes sharply and briefly stabilizes.
+
+The camera follows one continuous clockwise elliptical path around her, with controlled vertical rises and descents, consistent screen direction, strong parallax, and a smooth 24–85mm variable-focal-length feel. No abrupt zoom jumps.
+
+[0.0–1.0s] POSE 1 — Centered frontal medium close-up. She faces forward and lightly brushes the hair beside one ear. The camera performs a restrained push-in and locks on her eyes.
+
+[1.0–2.0s] POSE 2 — She turns into a three-quarter view and raises her chin. POSE 3 — Without breaking flow, she lowers her gaze as both hands settle softly near her collar and hair. The camera drops through a fast shallow arc, then brakes on her eyes.
+
+[2.0–3.0s] POSE 4 — She rotates into a strict left-profile silhouette. POSE 5 — She rolls one shoulder forward as the robe edge catches a sharp side rim light. The camera sweeps past her cheek and stops in an intimate profile close-up.
+
+[3.0–4.2s] POSE 6 — She gathers one fold of the robe at her waist. POSE 7 — She releases it and turns her mouth toward the lens in an over-the-shoulder glance. The camera dives to torso height, then rises into a close facial pass.
+
+[4.2–5.4s] POSE 8 — She lowers smoothly onto one raised knee on the satin sheet. POSE 9 — She extends one bare foot toward the lens as a bold foreshortened foreground shape. The camera rushes forward at floor level, then briefly suspends at the pose lock.
+
+[5.4–6.5s] POSE 10 — She rises into a three-quarter standing pose, one hand resting at her collarbone and the other touching her hair as the robe sweeps across her thigh. The camera glides rapidly past her waistline, then eases into a clean portrait lock.
+
+[6.5–7.6s] Without repeating any earlier pose, she folds inward, closes her eyes, takes one visible breath, then opens her eyes into a long upward stretch. The camera continues the same tight orbit, slow during the lock and fast through the transition.
+
+[7.6–8.7s] She twists into a rear three-quarter shoulder silhouette, turning only enough for her jawline and robe collar to catch the same strobe flash. The camera passes continuously from shoulder to face with strong physical parallax.
+
+[8.7–10.0s] The camera sweeps past her eyes, follows the robe collar, then arcs outward and descends as she settles into a dominant full-body stance, looking down toward the lens. End on a clean wide locked frame beneath one final white flash bloom, holding the final composition for the last moment.
+
+Audio: a minimal 128 BPM fashion pulse; synchronized camera-shutter clicks at every pose lock; one audible breath; subtle hair movement; soft fabric friction; faint room tone. No dialogue.
+
+Maintain one continuous character with stable identity, facial structure, anatomy, hairstyle, clothing, accessories, and anime style. Every numbered pose must remain visually distinct and appear once. Preserve the same white cyclorama and lighting geography throughout. No extra accessories, costume changes, duplicated limbs, anatomy drift, background changes, captions, logos, or visible text.

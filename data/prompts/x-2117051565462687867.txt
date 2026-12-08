@@ -1,0 +1,105 @@
+{
+
+"model": "gemini-omni-1.1-flash",
+
+"duration": 10,
+
+"aspect_ratio": "16:9",
+
+"resolution": "1080p",
+
+"shot": {
+
+"composition": "Extreme close-up, 85mm macro lens, shallow depth of field. Keep the character's lips, both mouth corners, and adjacent cheek clearly visible, with enough space to show the chopsticks and moving tentacles.",
+
+"camera_motion": "Nearly static camera with a subtle micro-pan following the contact between the tentacles and her cheek.",
+
+"structure": "Single continuous shot, no scene cuts, no jump cuts.",
+
+"frame_rate": "24fps"
+
+},
+
+"subject": {
+
+"description": "Use preset @9fa117e4-d8a7-4b74-8d78-ccd77e7991d1 as the adult female character reference. Strictly preserve her facial identity, hairstyle, hair color, skin tone, and body proportions.",
+
+"wardrobe": "Dress the character in the complete outfit from preset #2. Strictly preserve the clothing design, colors, materials, accessories, and fit.",
+
+"expression": "Calm and focused, with a slight smile and natural micro-expressions.",
+
+"reference_priority": "Preset #1 controls character identity and physical appearance. Preset #2 controls clothing and accessories only. Preserve these references throughout the entire shot."
+
+},
+
+"scene": {
+
+"location": "Minimalist white studio with soft purple LED backlighting and a glass table.",
+
+"time_of_day": "Evening.",
+
+"environment": "Gentle purple neon glow reflecting off glass surfaces, tiny water droplets visible on the clear tray."
+
+},
+
+"action": {
+
+"description": "The woman delicately picks up a small live octopus with clear glass chopsticks and slowly raises it toward her slightly parted lips. As the octopus reaches her mouth, its tentacles actively curl outward and press against her face, visibly resisting being drawn inward. Two tentacles briefly cling to her cheek and the corner of her mouth, while another curls beneath her lower lip. Individual suction cups make visible contact with her skin, holding momentarily before gradually releasing. She pauses briefly, maintaining a composed expression, then carefully adjusts the chopsticks to guide the curling tentacles into her mouth. The last visible tentacle stretches along her cheek, curls once, releases its grip, and disappears between her lips. She closes her mouth and finishes with gentle, closed-mouth chewing.",
+
+"timing": {
+
+"0–3s": "She lifts the small octopus from the clear tray and brings it toward her lips. Its wet tentacles curl and extend, with a tiny droplet falling back toward the tray.",
+
+"3–7s": "As she takes the octopus into her mouth, several tentacles remain outside, curling against her cheek and mouth corner. Their suction cups briefly attach, creating slight localized skin indentation. She pauses and carefully guides them inward with the chopsticks.",
+
+"7–10s": "The final tentacle briefly clings to her cheek, then gradually releases and slips completely into her mouth. She withdraws the chopsticks, closes her lips, and chews softly with subtle jaw movements."
+
+},
+
+"physics": "Keep the octopus small enough for the action to remain physically plausible. Maintain consistent anatomy, body size, and tentacle continuity. All tentacles remain connected to the octopus body. Show believable muscular curling, localized suction-cup attachment, slight skin indentation, and sequential release. Tentacles disappear only by visibly moving into her mouth.",
+
+"visual_constraints": "No blood, wounds, torn tissue, exposed mouth interior, detached tentacles, duplicated limbs, exaggerated facial distortion, or graphic chewing."
+
+},
+
+"props": [
+
+"A binaural ASMR microphone positioned just below the frame",
+
+"Clear glass chopsticks",
+
+"A clear acrylic tray containing a shallow puddle of water"
+
+],
+
+"cinematography": {
+
+"lighting": "Soft frontal beauty lighting with gentle overhead fill and faint purple rim lighting. Preserve natural skin texture and readable suction-cup contact.",
+
+"tone": "Serene, hypnotic, intimate.",
+
+"color_palette": "White studio surroundings, soft purple lighting, iridescent water reflections, and the original clothing colors from preset #2.",
+
+"visual_style": "Minimalist cinematic realism, clean digital detail, soft pastel grading.",
+
+"focus": "Maintain readable focus across the lips, nearby cheek, and attached tentacles. Avoid depth of field so shallow that the key contact details become blurred."
+
+},
+
+"audio": {
+
+"primary_sounds": "Delicate wet tentacle movements, faint suction-cup release sounds synchronized with detachment from her cheek, tiny water droplets, and soft closed-mouth chewing.",
+
+"ambient": "Quiet studio hum, subtle breathing, and a light glass-chopstick clink.",
+
+"music": "none",
+
+"dialogue": "none",
+
+"technical": "Binaural ASMR with amplified but restrained micro-sounds. Precisely synchronize each contact, suction release, and chewing sound with the visible action."
+
+},
+
+"notes": "Strictly use preset #1 for the adult character and preset #2 for her complete outfit. Prioritize visible tentacle resistance through curling, cheek contact, suction-cup attachment, and gradual release. Preserve her facial identity, clothing, and composed demeanor throughout. The entire octopus must visibly enter her mouth before the final closed-mouth chewing. No cuts, abrupt action skips, or disappearing tentacles."
+
+}

@@ -1,0 +1,11 @@
+integrated_multimodal_description:
+[Shot 1] 3D CG animation, Pixar-style, a medium-wide shot frames a plump cartoon scholar with a tiny topknot in a loose Tang-style robe, sitting up on a wooden bed in a cozy ancient bedroom. Bright moonlight paints a glowing square on the floor. He rubs his eyes, points at the patch, and says: [Chinese] 床前明月光……
+
+[Shot 2] At 00:06.000, cut to a closer shot. He kneels, pokes the moonlight, tries to roll it into a snowball but his palms close on nothing. He mutters: [Chinese] 疑是地上霜…… then licks the floor, winces, and shrugs.
+
+[Shot 3] At 00:12.000, low-angle shot looking up. His neck cracks as he looks at the window. The camera tilts up to reveal a warm-golden full moon with a sleepy cartoon face yawning. His jaw drops, pointing in awe: [Chinese] 举头望明月……
+
+[Shot 4] At 00:18.500, side view. A fluffy thought bubble shows his hometown: steaming noodles and a wagging dog. He murmurs: [Chinese] 低头思故乡…… Suddenly his stomach growls loudly. He grabs a bundle, sprints, trips over the doorstep, and tumbles onto his back. The moon chuckles silently. End at 25.00s.
+
+overall_soundscape: Night crickets, rustling bamboo, comical neck cracks, a heavy tumble thud, and a loud stomach growl.
+non_diegetic_music: Bouncy pipa melody, slowing into a tender guzheng phrase, then snapping back to a fast comedic flurry with a cymbal-sting.

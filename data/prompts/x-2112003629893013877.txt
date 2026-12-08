@@ -1,0 +1,45 @@
+{
+  "model": "gemini-omni-1.1-flash",
+  "duration": 10,
+  "aspect_ratio": "16:9",
+  "resolution": "1080p",
+  "shot": {
+    "composition": "Extreme close-up, 85mm macro lens, shallow depth of field",
+    "camera_motion": "static shot with subtle micro-pan across face and mouth",
+    "structure": "single continuous shot, no scene cuts, no jump cuts",
+    "frame_rate": "24fps"
+  },
+  "subject": {
+    "description": "young East Asian woman with shoulder-length dark hair with subtle teal highlights",
+    "wardrobe": "sleek black hoodie, translucent fingerless gloves, small silver stud earrings",
+    "expression": "curious and slightly anticipatory, eyes widening as she lifts the chicken, then shifting to focused satisfaction with softly closed eyes and gentle eyebrow raise while chewing"
+  },
+  "scene": {
+    "location": "luxurious high-rise apartment at night with floor-to-ceiling windows overlooking a rainy neon-lit city skyline",
+    "time_of_day": "night",
+    "environment": "dramatic city lights and neon reflections glowing on glass surfaces, soft rain streaks on the windows, subtle warm interior lighting mixing with cool neon hues"
+  },
+  "action": {
+    "description": "she delicately picks up a large crispy fried chicken wing with glass chopsticks, slowly lifts it so the skin crackles lightly, her eyes widen slightly in mild anticipation, then she takes a big bite into the crunchy skin and juicy meat, chewing softly with subtle lip and jaw movements while maintaining a concentrated, satisfied look as sauce and juices glisten",
+    "physics": "realistic crispy skin crackle and shatter on bite, juicy meat resistance and soft squish, slight steam and oil sheen, gentle chewing motion with minor sauce drip"
+  },
+  "props": [
+    "Blue Yeti-style binaural mic",
+    "glass chopsticks",
+    "clear acrylic tray with a single large crispy fried chicken wing resting on paper"
+  ],
+  "cinematography": {
+    "lighting": "soft key light on the face mixed with colorful neon rim lighting from the city outside and gentle reflections",
+    "tone": "intimate, cinematic, and visually striking with a hypnotic night-time atmosphere",
+    "color_palette": "deep blacks, vibrant neon pinks and blues from the city, warm golden chicken tones, cool glass reflections",
+    "visual_style": "cinematic realism with elevated production value, soft pastel grading, and atmospheric depth"
+  },
+  "audio": {
+    "primary_sounds": "crispy skin crackle and shatter, juicy meat squish, soft chew and lip smacks",
+    "ambient": "quiet distant city hum, faint rain on windows, subtle breathing, faint chopstick clink against glass",
+    "music": "none",
+    "dialogue": "none",
+    "technical": "binaural, amplified micro-sounds for ASMR effect"
+  },
+  "notes": "ASMR-focused continuous close-up. Emphasize the shift from anticipatory eyes to concentrated, satisfied chewing. Prioritize realistic crispy skin physics, juicy textures, soft chewing, and detailed sound design. Keep the city background softly out of focus so it enhances the scene without distracting from the subject."
+}

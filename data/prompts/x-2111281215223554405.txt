@@ -1,0 +1,45 @@
+{
+  "model": "gemini-omni-1.1-flash",
+  "duration": 10,
+  "aspect_ratio": "16:9",
+  "resolution": "1080p",
+  "shot": {
+    "composition": "Extreme close-up, 85mm macro lens, shallow depth of field",
+    "camera_motion": "static shot with subtle micro-pan across face and mouth",
+    "structure": "single continuous shot, no scene cuts, no jump cuts",
+    "frame_rate": "24fps"
+  },
+  "subject": {
+    "description": "young East Asian woman with shoulder-length dark hair with subtle teal highlights",
+    "wardrobe": "sleek black hoodie, translucent fingerless gloves, small silver stud earrings",
+    "expression": "curious and slightly surprised, eyes widening as she lifts the crayfish, then shifting to focused concentration with subtly raised eyebrows while chewing"
+  },
+  "scene": {
+    "location": "minimalist white studio with soft purple LED backlighting and glass table",
+    "time_of_day": "evening",
+    "environment": "gentle purple neon glow reflecting off glass surfaces, faint steam rising from water"
+  },
+  "action": {
+    "description": "she delicately picks up a small live crayfish with glass chopsticks, slowly lifts it so its legs and claws twitch, her eyes widen slightly in mild surprise, then she places the whole crayfish into her mouth and chews softly with subtle lip and jaw movements while maintaining a concentrated look",
+    "physics": "realistic crayfish leg and claw twitching, slight shell resistance, gentle crunch and soft chew motion"
+  },
+  "props": [
+    "Blue Yeti-style binaural mic",
+    "glass chopsticks",
+    "clear acrylic tray with a small puddle of water and a live crayfish"
+  ],
+  "cinematography": {
+    "lighting": "soft overhead ring light with faint rim accents on facial features",
+    "tone": "serene yet slightly playful, hypnotic, intimate",
+    "color_palette": "white, soft purple, cool water reflections",
+    "visual_style": "minimalist cinematic realism, clean digital look with soft pastel grading"
+  },
+  "audio": {
+    "primary_sounds": "soft shell crunch, gentle squish, faint leg scraping, water drip",
+    "ambient": "quiet studio hum, subtle breathing, slight chopstick clink against glass",
+    "music": "none",
+    "dialogue": "none",
+    "technical": "binaural, amplified micro-sounds for ASMR effect"
+  },
+  "notes": "ASMR-focused continuous close-up. Emphasize the shift from curious/surprised eyes to concentrated chewing. Prioritize realistic micro-movements of the crayfish, soft chewing, and detailed sound design. Keep it clean and non-graphic."
+}

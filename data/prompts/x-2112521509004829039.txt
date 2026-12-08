@@ -1,0 +1,38 @@
+{
+  "description": "An insanely fast, high-octane cinematic drone shot begins high above jagged snow-capped mountain peaks at golden hour with extreme athletes already mid-air. The camera drops vertically at breakneck speed, weaving between base jumpers and paragliders, then rockets through a narrow canyon at water level, skimming inches above a raging river while racing alongside a freestyle motocross rider launching massive jumps. It blasts out into open ocean, cutting between massive waves and surfers, then punches into a neon-soaked city at night before the sun rises, slicing between skyscrapers and over a roaring festival crowd. The pace gradually eases as the camera locks onto a floating Red Bull can suspended in mid-air above a cliff edge, surrounded by motion energy trails and wind particles. The shot ends with a premium, slow-motion macro close-up of the authentic Red Bull can with its classic blue-silver design, bull logo, and condensation droplets.",
+  "style": "premium cinematic hyper-realistic extreme sports commercial with luxury product photography and intense energy",
+  "camera": "ultra-aggressive FPV-style drone with rapid direction changes, barrel rolls, and close proximity flybys, transitioning into stabilized high-speed tracking then a controlled slow orbital and push-in for the product reveal",
+  "lighting": "dramatic golden hour mountain light shifting into harsh midday canyon sun, then cool ocean highlights, neon city glow, and final soft cinematic key light with subtle lens flares and energy glow on the can",
+  "environment": "towering snow-capped peaks, narrow rocky canyons with rushing rivers, open ocean with massive waves, neon-lit urban skyline at dawn, cliff edge overlooking everything, high-altitude atmosphere with wind and motion",
+  "elements": [
+    "snow-capped mountain peaks",
+    "base jumpers and paragliders in mid-air",
+    "freestyle motocross rider mid-jump",
+    "raging canyon river",
+    "ocean waves and surfers",
+    "neon city skyscrapers",
+    "festival crowd far below",
+    "authentic sealed Red Bull can with classic blue and silver design and bull logo",
+    "motion energy trails and wind particles",
+    "condensation droplets on the can"
+  ],
+  "motion": "extremely aggressive and chaotic high-speed FPV descent and multi-terrain flythrough for the first 7 seconds with rapid cuts and direction changes, then a sudden but smooth deceleration into a graceful slow-motion orbit and push-in for the final 3 seconds focused on the can",
+  "duration": "10 seconds",
+  "ending": "The authentic Red Bull can remains perfectly centered floating above the cliff edge as the camera slowly orbits and finishes with a sharp macro close-up highlighting the logo, metallic texture, and glowing energy droplets.",
+  "text": "none",
+  "keywords": [
+    "16:9",
+    "premium commercial",
+    "extreme sports drone",
+    "FPV chaos",
+    "hyper-realistic",
+    "high energy product reveal",
+    "authentic Red Bull can",
+    "canyon flythrough",
+    "ocean skim",
+    "city rush",
+    "macro can shot",
+    "no text",
+    "no extra logos"
+  ]
+}

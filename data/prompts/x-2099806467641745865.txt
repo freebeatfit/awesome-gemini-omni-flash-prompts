@@ -1,0 +1,124 @@
+I. Main Subject of the Ad Short
+
+Dish: Sweet and Sour Pork.
+Style: Realistic high-end food photography, warm soft light, realistic ingredient textures, restrained sauce highlights.
+Specs: Full 9:16 vertical screen, 1080x1920, 24fps.
+Duration: Generated in four segments of 10 seconds each; Segment 1 is cropped to 0-8s, others remain complete, final cut is 38s.
+II. Production Process Breakdown
+Cut pork belly into chunks, rinse and drain, mix with egg and starch, then coat with dry powder; fry until golden, remove and drain oil, briefly fry side dishes and set aside; make sweet and sour sauce, return fried meat to pan to coat; add tomato, onion, and green pepper, toss evenly and plate.
+This version uses tomato, onion, and green pepper, no pineapple, no fabricated double-frying steps.
+
+III. Common Generation Requirements for All Four Segments
+
+Submit these common requirements together with the corresponding segment prompt.
+
+[Full Vertical Screen]
+
+Every frame must be a complete kitchen space shot by the same vertical camera, with continuous perspective, lighting, and occlusion relationships. Wok, hands, containers, and operation trajectories naturally fit within the vertical field of view.
+
+Prohibit embedding horizontal cooking videos in the center and splicing walls/countertops above and below. Prohibit split screens, picture-in-picture, horizontal seams, black bars, blurred fills, and repeated backgrounds.
+
+Reference materials are only used to understand process, meat shape, and doneness; do not paste the rectangular frames of reference materials directly into the generated scene.
+
+[Meat Chunk Shape]
+
+Use real photos as the primary visual basis. Pork belly pieces are approx. 1.5cm wide, 2cm long, irregular, slightly short/long, slightly bent small chunks, with varying edges and directions, not regular cuboids or thin strips.
+
+Size is a setting requirement, not precise measurement from images. Do not interpret size descriptions as mold-like geometric shapes.
+
+Maintain the same batch of meat's shape and size range throughout cutting, marinating, coating, frying, saucing, and plating. Only allow normal slight shrinkage and surface changes; do not suddenly enlarge, round, square, or merge.
+
+For coating stage, refer to real white powder texture; for frying/saucing stages, refer to corresponding cooked meat images, do not copy raw meat white powder state onto cooked meat.
+
+[Kitchen & Utensils]
+
+Same kitchen, same chef clothing/hands, same dark gray countertop and steel backsplash. Uniformly use black wok, stainless steel spatula, round skimmer, steel basin, beige prep tray, and white serving plate.
+Fix warm soft main light at top-left, natural food colors. Side dishes only red tomato, purple onion, green pepper, consistent cuts and proportions.
+
+[Sound & Text]
+
+Generated clips keep only slight ambient cooking sounds, no voiceover, dialogue, music, subtitles, titles, watermarks, or branding. Continuous Chinese voiceover is added separately in post-production.
+
+IV. Complete Segment Prompts
+
+Segment 1: Prep, Egg Mixing, and Powder Coating
+
+Generate 10s, full 9:16 vertical realistic food ad, following above common requirements.
+
+00-03s:
+Oblique close-up showing pork belly cut into natural short/long small chunks, simple cuts showing rinsing/draining, and tomato/onion/green pepper prep. Establish correct size during cutting, do not cut large cubes first then shrink later.
+
+03-07s:
+Put same batch of meat into steel basin, mix with egg and starch, gently stir. Wet batter adheres to surface, pieces remain separate, do not become soup or dough. At 6-7s pick up one coated piece, then show it entering dry powder.
+
+07-10s:
+Fingers gently turn/flipping, letting dry powder adhere to natural edges and wrinkles. Lift and shake off excess powder, surface is dry matte, uneven white powder coat, retaining fine crumbs and natural bumps. Gently place on prep tray, loosely overlapping other pieces, not neatly arranged.
+
+Cinematography:
+Warm soft side light, stable oblique close-up, fingers/powder bowl/tray rim provide scale reference. Depth of field sufficient to see full meat outline; no steam during prep stage.
+Avoid:
+Large cubes, powder bricks, meatballs, strips, thick shells, rounding/squaring, multiple pieces sticking together, sudden enlargement during coating.
+
+Transition:
+End with un-fried meat; Segment 2 must inherit this batch's shape. Edit keeps only first 8s of this segment, no static frames or stretching.
+Segment 2: Frying, Setting, and Draining Oil
+
+Generate 10s, full 9:16 vertical realistic food ad, following above common requirements.
+00-03s:
+Beige tray holds coated meat consistent with previous segment. Use tools to slide meat pieces individually from tray edge into hot oil. Size/outline unchanged before/after entry, do not dump whole tray, do not put hands in oil.
+
+03-07s:
+Fine bubbles surround meat, powder sets first, then gently separate with skimmer. Compress waiting time via cuts, outer layer turns from white to pale yellow, then light golden. Retain natural bends and crispy shell bumps, do not puff up into chicken nuggets or balls.
+07-10s:
+Skimmer lifts fried meat, drains oil over wok; then cut to show tomato/onion/green pepper briefly fried, lifted/drained, placed separately from fried meat.
+
+Cinematography:
+Stable oblique medium-close and draining close-up combined, retain wok rim/skimmer as scale. Warm light shows light golden crispy shell, realistic bubbles, no smoke obscuring meat shape.
+Avoid:
+Instant cooking, burning, huge puffy shells, merging meat, hand touching hot oil, early appearance of sauce, adding double-frying actions.
+
+Transition:
+End with light golden fried meat, un-sauced; side dishes processed for later use.
+Segment 3: Making Sauce and Coating Meat
+
+Generate 10s, full 9:16 vertical realistic food ad, following above common requirements. Especially prohibit horizontal embedding and vertical splicing.
+
+00-01s:
+Wok has only thin oil, no red sauce/meat/side dishes. Chef holds small bowl with red sauce, bowl and wok center clearly in frame, not yet pouring.
+
+01-03s:
+Keep continuous shot. Move bowl over wok center, tilt, sauce falls along real trajectory from bowl mouth, spreads after hitting bottom. Other hand scrapes residual sauce with spatula. Bowl sauce decreases, wok sauce increases accordingly, move away after empty.
+03-05s:
+Small container with liquid seasoning clearly enters frame, pours, stream continuously falls into wok. Spatula stirs bottom-to-top, sauce foams slightly, becomes thicker. Allow cut to compress waiting time only after pouring completes.
+
+05-07s:
+Skimmer with drained fried meat enters frame first, then tilts, letting meat slide naturally into sauce. Fully show source and falling process, do not let meat appear suddenly in wok.
+07-10s:
+Spatula gently pushes/lifts/flips from bottom, letting thin sauce adhere to each piece. Shape strictly references real fried/sauced images: natural irregularity, slight bends, fine wrinkles/bumps clear. Turn from light golden to golden-orange glossy surface, do not force deep red.
+
+Cinematography:
+Stable oblique close-up, same perspective showing hands/bowl/wok/pouring trajectory. Slight real steam, not blocking key actions, no violent zoom.
+Avoid:
+Sauce appearing from nowhere, infinite sauce from empty bowl, jump cuts during pouring, sudden meat increase, becoming round/square after saucing, thick sauce hiding shape, stringy/full broth.
+
+Transition:
+End with same batch meat thinly sauced, side dishes not yet returned; Segment 4 inherits sauce color/meat shape/count.
+Segment 4: Tossing Side Dishes and Plating
+
+Generate 10s, full 9:16 vertical realistic food ad, following above common requirements.
+00-03s:
+Add processed tomato/onion/green pepper to sauced meat, spatula gently lifts/tosses quickly from bottom. Side dishes retain outlines/colors, meat maintains previous size, no deformation/merging.
+
+03-06s:
+Scoop dish into same white serving plate in batches with spatula. Scooping/moving/placing actions complete and credible. Hands only hold tools or cool plate edge, do not grab hot meat. Natural loose stacking, portion comes from ingredients in wok, no addition.
+06-10s:
+Slow push from oblique close-up showing plate rim, displaying short/long irregular meat chunks, bumpy crispy shell, and thin glossy sauce. Red tomato/purple onion/green pepper naturally interspersed. Finally stabilize on dynamic finished product, slight rising steam, no static frames.
+
+Cinematography:
+Continue warm soft side light and same scene, highlight fine sauce glints, retain meat outlines and full plate sense of quantity.
+
+Avoid:
+Changing meat shape after plating, big spheres, regular bricks, bare-handed hot plating, exaggerated height, thick white steam, adding pineapple/sesame/cilantro.
+
+Transition:
+Finished product corresponds to previous batch, only changing doneness/surface state, not identity.

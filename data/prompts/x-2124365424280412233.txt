@@ -1,0 +1,36 @@
+{
+  "prompt": "Ultra-photorealistic cinematic macro video, 16:9 widescreen, 10 seconds, shallow depth of field, tilt-shift lens, 4K detail. Everything looks like a real handcrafted physical model with believable scale, realistic textures, natural lighting, and seamless interaction between a giant realistic human hand and the miniature world. A dark wooden workshop table fills the environment.",
+  "timeline": [
+    {
+      "time": "0-2s",
+      "scene": "Extreme macro close-up of a rough, ordinary gray rock resting on the dark wooden workshop table. A giant realistic human hand enters frame and taps the rock once with a tiny silver hammer. A thin hairline crack instantly appears, releasing a beam of warm golden light through the stone. Fine dust particles float visibly inside the illuminated light rays.",
+      "camera": "Extreme macro close-up, shallow depth of field, subtle handheld micro-movement, cinematic focus on the crack."
+    },
+    {
+      "time": "2-4s",
+      "scene": "The rock slowly splits open in dramatic slow motion, revealing a glowing crystal cavern hidden inside. A tiny medieval kingdom is built into the cavern walls, featuring a detailed stone castle, winding staircases, hanging lanterns, bridges crossing giant amethyst crystals, and tiny villagers looking upward in amazement.",
+      "camera": "Slow cinematic push-in through the opening rock toward the miniature kingdom, maintaining realistic miniature scale and tilt-shift depth of field."
+    },
+    {
+      "time": "4-6s",
+      "scene": "The giant hand gently reaches into the miniature cavern, carefully lifts a tiny glowing orb, and places it above the castle. The orb activates the kingdom. Waterfalls of liquid golden light pour from the crystals while a glowing blue river begins flowing through the cavern. Fireflies and floating lanterns rise into the air as tiny villagers cheer and celebrate.",
+      "camera": "Smooth macro tracking movement following the hand and orb, then gently tilting toward the illuminated castle and glowing river."
+    },
+    {
+      "time": "6-8s",
+      "scene": "The camera glides through the miniature kingdom at street level. It passes tiny medieval market stalls, detailed villagers, tiny dragons perched naturally on castle towers, and glowing mushrooms along winding stone paths. Soft mist drifts between buildings while volumetric golden and blue light streams through the crystal cavern.",
+      "camera": "Low street-level cinematic glide, smooth forward motion, immersive parallax, shallow depth of field, realistic miniature perspective."
+    },
+    {
+      "time": "8-10s",
+      "scene": "The camera rapidly but smoothly pulls backward out of the cavern, revealing that the magical kingdom exists inside just one ordinary gray rock sitting among many similar stones on the dark wooden workshop table. The giant hand picks up a second ordinary rock and taps it once with the tiny silver hammer. A completely different mysterious colored light begins leaking through its new crack. Hold on the glowing crack for the final frame.",
+      "camera": "Fast smooth pull-back transitioning from immersive miniature scale to wide tabletop view, ending with a macro close-up of the second rock's glowing crack."
+    }
+  ],
+  "visual_style": {
+    "look": "Ultra-photorealistic miniature fantasy",
+    "lighting": "Cinematic volumetric lighting, warm golden rays, glowing blue water, luminous crystals, soft atmospheric mist",
+    "materials": "Realistic stone, crystal, wood, metal, fabric, skin, dust, water and miniature architectural textures",
+    "hand": "Photorealistic human skin texture, natural finger movement, physically believable interaction with the miniature objects",
+    "scale": "Strong miniature scale illusion with believable proportions and realistic physical-world interaction",
+    "camera": "Macro tilt-shift lens, shallow depth of field, cinematic focus transitions, smooth camera movement

@@ -1,0 +1,45 @@
+{
+  "shot": {
+    "composition": "Extreme close-up on mouth, lips, and the lemon, 90mm macro lens, tripod-mounted, very shallow depth of field",
+    "camera_motion": "mostly static with a slow subtle push-in as she bites and a slight micro-tilt following the juice",
+    "frame_rate": "30fps",
+    "film_grain": "clean digital with soft natural LUT"
+  },
+  "subject": {
+    "description": "young woman with dark hair pulled back, light freckles, natural makeup",
+    "wardrobe": "plain black t-shirt, translucent fingerless gloves",
+    "character_consistency": "calm at first, then visibly reacting to the sourness with squinting eyes, slight grimace, and watery eyes"
+  },
+  "scene": {
+    "location": "minimalist white studio with soft daylight-style lighting and a clean wooden surface",
+    "time_of_day": "afternoon",
+    "environment": "simple setup with a small white plate, faint citrus oil mist in the air"
+  },
+  "visual_details": {
+    "action": "she holds a whole raw lemon with gloved hands, brings it close to her mouth, bites firmly into the peel and flesh, juice squirts and drips down her chin and fingers, she chews slowly while her face tightens from the sourness, then sucks the remaining juice",
+    "props": "blue binaural-style microphone positioned near the mouth, small white plate, one whole yellow lemon",
+    "physics": "realistic lemon peel resistance, juicy pulp bursting, juice dripping and running, slight pulp and oil on lips and gloves"
+  },
+  "cinematography": {
+    "lighting": "soft frontal key light with gentle highlights on the wet lemon surface and juice droplets",
+    "tone": "intimate, slightly uncomfortable, sensory and reactive",
+    "color_palette": "bright yellow lemon, white background, natural skin tones, clear juice highlights"
+  },
+  "audio": {
+    "dialogue": null,
+    "primary_sounds": "crisp bite into peel, juicy squirt and pulp tearing, wet chewing, soft sucking of juice, subtle lip smacking",
+    "ambient": "quiet studio room tone",
+    "environmental_details": "light breathing, faint juice drip sounds, occasional soft swallow",
+    "music": "none",
+    "technical_effects": "binaural / close-mic 3D audio emphasizing mouth and juice sounds"
+  },
+  "style": {
+    "visual_aesthetic": "minimalist cinematic realism, ASMR-focused",
+    "aspect_ratio": "16:9",
+    "quality": "high",
+    "duration": "10 seconds"
+  },
+  "notes": {
+    "context": "Awkward sour-lemon ASMR concept highlighting the intense bite, juice spray, and visible facial reaction to the extreme sourness."
+  }
+}
