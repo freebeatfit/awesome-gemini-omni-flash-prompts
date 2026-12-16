@@ -1,0 +1,66 @@
+{
+ "duration": "15 seconds",
+ "aspect_ratio": "16:9",
+ "style": "ultra-photorealistic cinematic macro surrealism with delicate volumetric lighting and extreme shallow depth of field",
+ "camera": {
+ "style": "slow floating macro drone mixed with intimate extreme close-ups",
+ "depth_of_field": "very shallow with creamy bokeh and occasional focus pulls",
+ "movement": "gentle orbits, subtle push-ins, and slow rises"
+ },
+ "environment": {
+ "setting": "a single weathered wooden tabletop under soft dawn light, with scattered moss, dew, and a few tiny pebbles",
+ "atmosphere": "fine morning mist, floating dust motes, subtle light rays through nearby window"
+ },
+ "main_subject": "a single microscopic glowing spore resting on a patch of moss that rapidly grows into an intricate miniature bioluminescent fungal city",
+ "timeline": [
+ {
+ "time": "0-3s",
+ "scene": "Extreme macro of a tiny translucent spore sitting on damp moss. Soft dawn light catches the wood grain and dew droplets.",
+ "action": "The spore pulses with warm amber-gold light. Fine mycelium threads of light begin spreading outward across the moss like living circuitry.",
+ "camera": "Slow high-angle macro orbit around the spore."
+ },
+ {
+ "time": "3-6s",
+ "scene": "The mycelium rises and branches into delicate translucent fungal towers, arches, and bridges no taller than a few centimeters.",
+ "action": "Structures assemble with liquid elegance into a miniature city of living light. Soft glowing spores drift between the towers like fireflies.",
+ "camera": "Smooth descending push-in through the growing architecture."
+ },
+ {
+ "time": "6-10s",
+ "scene": "The fungal city is fully formed and alive. Tiny luminous humanoid figures made of pure light walk along the moss bridges and glowing pathways.",
+ "action": "A central mushroom spire opens like a flower, releasing a slow cascade of floating orbs of light. The entire city gently breathes and pulses.",
+ "camera": "Gentle forward tracking shot at miniature human height through the glowing streets."
+ },
+ {
+ "time": "10-13s",
+ "scene": "The city begins to gently dissolve.",
+ "action": "Towers break into thousands of floating luminous spores and crystalline fragments that rise and rearrange into a slowly rotating geometric mandala hovering above the moss.",
+ "camera": "Pulling back and tilting upward to follow the ascending fragments."
+ },
+ {
+ "time": "13-15s",
+ "scene": "Final wide macro shot of the now-quiet mossy wooden surface at dawn.",
+ "action": "The last spores merge into one bright, slowly rising star-like particle that drifts upward and out of frame. Only faint residual glowing lines remain on the moss.",
+ "camera": "Locked wide establishing macro shot with a very slow upward tilt."
+ }
+ ],
+ "lighting": {
+ "style": "cinematic volumetric and bioluminescent",
+ "effects": [
+ "soft amber, gold, and teal glows",
+ "god rays through fungal structures",
+ "delicate lens flares",
+ "natural dawn ambient light with warm-to-cool transition"
+ ]
+ },
+ "motion": {
+ "style": "smooth, ethereal, and weightless",
+ "physics": "organic growth with elegant, almost liquid movement",
+ "feel": "intimate, dreamlike, and contemplative"
+ },
+ "final_frame": {
+ "subject": "quiet mossy wooden tabletop under dawn light with one bright particle drifting upward",
+ "composition": "wide cinematic macro establishing shot",
+ "hold": "brief peaceful hold"
+ }
+}

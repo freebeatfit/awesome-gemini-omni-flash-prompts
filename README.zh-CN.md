@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=google-omni-skateboard-motion-fx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/google-omni-skateboard-motion-fx.jpg" width="240" alt="Animated Motion Effects on a Skateboard" title="Animated Motion Effects on a Skateboard"></a> <a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2087412312118550875&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2087412312118550875.jpg" width="240" alt="Miniature Countryside House Timelapse Build" title="Miniature Countryside House Timelapse Build"></a> <a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2062925430290526486&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2062925430290526486.jpg" width="240" alt="Word By Word Text Animation" title="Word By Word Text Animation"></a></p>
 <p align="center"><a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2094760813794111843&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2094760813794111843.jpg" width="240" alt="Coconut Water Storyboard Commercial" title="Coconut Water Storyboard Commercial"></a> <a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2060068841573498998&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2060068841573498998.jpg" width="240" alt="Pulp Fiction Sims Style" title="Pulp Fiction Sims Style"></a> <a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=google-omni-alphabet-items-montage&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/google-omni-alphabet-items-montage.jpg" width="240" alt="Rapid-Fire A-to-Z Alphabet Items Montage" title="Rapid-Fire A-to-Z Alphabet Items Montage"></a></p>
 
-**收录 92 位创作者的 214 条提示词，每日更新**
+**收录 93 位创作者的 220 条提示词，每日更新**
 
 **[▶ 现在就做一支视频 →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
 
@@ -27,11 +27,11 @@ Google DeepMind 的 **Gemini Omni 1.2 Flash** 支持生成与对话式编辑视�
 - [音乐视频与表演](#music-videos) (7)
 - [动作与冒险](#action) (19)
 - [剧情短片](#short-films) (13)
-- [动画与奇幻](#animation) (35)
-- [广告与时尚](#ads-fashion) (64)
+- [动画与奇幻](#animation) (37)
+- [广告与时尚](#ads-fashion) (66)
 - [对白与喜剧](#dialogue-comedy) (9)
-- [日常生活](#everyday-life) (22)
-- [运镜与特效](#camera-effects) (45)
+- [日常生活](#everyday-life) (23)
+- [运镜与特效](#camera-effects) (46)
 - [安装为技能](#install-as-a-skill)
 - [提交提示词](#add-a-prompt)
 
@@ -1056,6 +1056,45 @@ A realistic hand slowly squeezes a sleek metallic tube with a polished nozzle. I
 ```
 
 [阅读完整提示词](prompts/animation.md#x-2085559452481261606)
+
+</details>
+
+<a id="x-2128857952022860151"></a>
+### A Microscopic Spore Builds A Fungal City
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128857952022860151&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2128857952022860151.jpg" width="260" alt="A Microscopic Spore Builds A Fungal City" title="A Microscopic Spore Builds A Fungal City"></a>
+
+[@MrDasCreates](https://x.com/MrDasCreates/status/2128857952022860151) · **[在 Freebeat 试做 →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128857952022860151&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>提示词</summary>
+
+```text
+{
+ "duration": "15 seconds",
+ "aspect_ratio": "16:9",…
+```
+
+[阅读完整提示词](prompts/animation.md#x-2128857952022860151)
+
+</details>
+
+<a id="x-2129837178108915844"></a>
+### Golden Liquid Repairs A Miniature Opera
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2129837178108915844&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2129837178108915844.jpg" width="260" alt="Golden Liquid Repairs A Miniature Opera" title="Golden Liquid Repairs A Miniature Opera"></a>
+
+[@Fujimoto_hina](https://x.com/Fujimoto_hina/status/2129837178108915844) · **[在 Freebeat 试做 →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2129837178108915844&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>提示词</summary>
+
+```text
+{
+  "prompt": "Ultra-realistic cinematic miniature world, vertical 9:16, 10 seconds. A beautifully detailed miniature grand European opera house in an old square at dusk, featuring marble columns, a stained-glass dome, and a red-carpet staircase. The…
+```
+
+[阅读完整提示词](prompts/animation.md#x-2129837178108915844)
 
 </details>
 
@@ -2254,6 +2293,26 @@ A high-fashion editorial stor…
 
 </details>
 
+<a id="x-2130323335791952280"></a>
+### A Miniature Amusement Park Restored
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2130323335791952280&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2130323335791952280.jpg" width="260" alt="A Miniature Amusement Park Restored" title="A Miniature Amusement Park Restored"></a>
+
+[@Fujimoto_hina](https://x.com/Fujimoto_hina/status/2130323335791952280) · **[在 Freebeat 试做 →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2130323335791952280&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>提示词</summary>
+
+```text
+{
+  "format": "vertical 9:16",
+  "duration": "10 seconds",…
+```
+
+[阅读完整提示词](prompts/ads-fashion.md#x-2130323335791952280)
+
+</details>
+
 <a id="x-2058058848553128352"></a>
 ### Samsung Galaxy S26 Night City Ad
 
@@ -2341,6 +2400,26 @@ keep changing the bag continuously (s-1-click), and change the background color 
 ```
 
 [阅读完整提示词](prompts/ads-fashion.md#x-2060363276987388233)
+
+</details>
+
+<a id="x-2128779158939721858"></a>
+### Two Women Duel On A European Street
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128779158939721858&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2128779158939721858.jpg" width="260" alt="Two Women Duel On A European Street" title="Two Women Duel On A European Street"></a>
+
+[@AaqibVx](https://x.com/AaqibVx/status/2128779158939721858) · **[在 Freebeat 试做 →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128779158939721858&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>提示词</summary>
+
+```text
+Create a breathtaking 20-second ultra-photorealistic cinematic martial arts action sequence featuring two beautiful, athletic young women facing off in an elegant old European street.
+
+**VISUAL STYLE:** Shot on ARRI ALEXA 65,  anamorphic cinema lense…
+```
+
+[阅读完整提示词](prompts/ads-fashion.md#x-2128779158939721858)
 
 </details>
 
@@ -2818,6 +2897,26 @@ The video shows items of the alphabet. An unusual item starting with each letter
 ```
 
 [阅读完整提示词](prompts/everyday-life.md#google-omni-alphabet-items-montage)
+
+</details>
+
+<a id="x-2128369138146177318"></a>
+### A Podcast Style AI Influencer
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128369138146177318&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2128369138146177318.jpg" width="260" alt="A Podcast Style AI Influencer" title="A Podcast Style AI Influencer"></a>
+
+[@RikkiAje__](https://x.com/RikkiAje__/status/2128369138146177318) · **[在 Freebeat 试做 →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128369138146177318&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>提示词</summary>
+
+```text
+“Create a hyper-realistic podcast style video featuring the woman from {image1}.
+
+Use {image1} as the exclusive character identity reference. Strictly preserve her facial features, hairstyle, skin tone and physical characteristics throughout the enti…
+```
+
+[阅读完整提示词](prompts/everyday-life.md#x-2128369138146177318)
 
 </details>
 
@@ -3879,6 +3978,24 @@ Ultra-realistic cinematic video set inside a beautiful Indian temple during the 
 ```
 
 [阅读完整提示词](prompts/camera-effects.md#x-2067639920051761445)
+
+</details>
+
+<a id="x-2094545769504072098"></a>
+### Smart Home Interface Transformation Sequence
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2094545769504072098&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2094545769504072098.jpg" width="260" alt="Smart Home Interface Transformation Sequence" title="Smart Home Interface Transformation Sequence"></a>
+
+[@meAsifAi](https://x.com/meAsifAi/status/2094545769504072098) · **[在 Freebeat 试做 →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2094545769504072098&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>提示词</summary>
+
+```text
+Create a 10-second cinematic smart-home transformation video based strictly on the storyboard. Preserve the exact same modern A-frame house, architecture, proportions and frontal composition throughout. First-person POV. Male hands wearing matte blac…
+```
+
+[阅读完整提示词](prompts/camera-effects.md#x-2094545769504072098)
 
 </details>
 

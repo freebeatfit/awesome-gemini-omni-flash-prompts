@@ -1623,6 +1623,95 @@ Digital full-frame photography style with hyper-realistic detail. Panel one emph
 
 </details>
 
+<a id="x-2130323335791952280"></a>
+### A Miniature Amusement Park Restored
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2130323335791952280&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="../previews/x-2130323335791952280.jpg" width="260" alt="A Miniature Amusement Park Restored" title="A Miniature Amusement Park Restored"></a>
+
+[@Fujimoto_hina](https://x.com/Fujimoto_hina/status/2130323335791952280) · **[Try on Freebeat →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2130323335791952280&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+{
+  "format": "vertical 9:16",
+  "duration": "10 seconds",
+  "style": "ultra-realistic cinematic miniature diorama, macro photography, tilt-shift lens, photorealistic textures, cinematic depth of field, magical atmosphere",
+  "scene": {
+    "environment": "A beautifully detailed miniature amusement park, abandoned and covered in dust, cobwebs and rust. A broken Ferris wheel stands motionless, the carousel is faded, and all park lights are dead.",
+    "characters": [
+      "Tiny park workers wearing bright yellow jackets, long pants, helmets and boots, standing near the entrance.",
+      "A tiny girl wearing a consistent red raincoat, long jeans and yellow boots, holding a deflated balloon."
+    ]
+  },
+  "timeline": [
+    {
+      "time": "0:00-0:03",
+      "scene": "HOOK",
+      "action": "A giant realistic human hand immediately enters the frame holding a soft paintbrush. Extreme macro close-up as the brush sweeps across the dusty carousel, lifting thick dust into a beautiful golden cloud. Faded colors instantly become bright, glossy and restored. Tiny workers look up in amazement."
+    },
+    {
+      "time": "0:03-0:07",
+      "scene": "THE FIX",
+      "action": "The giant hand carefully applies oil from a tiny oil can to the Ferris wheel's central mechanism. The wheel slowly begins rotating smoothly. The hand then uses a tiny tool to activate the dead park lamps one by one. Thousands of warm golden lights illuminate the amusement park. Workers cheer excitedly as the girl's deflated balloon magically inflates and floats gently upward."
+    },
+    {
+      "time": "0:07-0:10",
+      "scene": "MAGICAL REVEAL",
+      "action": "The camera rapidly pulls back to reveal the entire restored amusement park glowing beneath a deep blue twilight sky. The carousel spins beautifully, the Ferris wheel shines with golden lights, and tiny families in warm coats walk through the park. The little girl in the red raincoat waves toward the giant hand. The hand gently taps one finger against the Ferris wheel, releasing a beautiful ripple of golden sparkles across the entire park."
+    }
+  ],
+  "camera": {
+    "opening": "Extreme macro close-up with immediate action.",
+    "middle": "Smooth tracking shots following the giant hand and restoration.",
+    "ending": "Fast cinematic pullback revealing the entire glowing miniature park.",
+    "movement": "Smooth, stable, cinematic transitions with consistent miniature perspective."
+  },
+  "lighting": {
+    "initial": "Dim, dusty and muted abandoned atmosphere.",
+    "transformation": "Warm golden illumination with floating dust particles.",
+    "final": "Deep blue twilight contrasting with thousands of glowing golden lights."
+  },
+  "visual_details": [
+    "Hyper-realistic miniature scale",
+    "Realistic human hand proportions and detailed skin texture",
+    "Physically believable object interactions",
+    "Intricate Ferris wheel and carousel mechanisms",
+    "Golden dust particles and magical sparkles",
+    "Glossy restored surfaces",
+    "Cinematic macro photography",
+    "Shallow depth of field",
+    "Tilt-shift photography"
+  ],
+  "consistency_rules": [
+    "Maintain identical miniature scale throughout.",
+    "Keep the girl's red raincoat, long jeans and yellow boots consistent.",
+    "Maintain consistent character appearances.",
+    "Every tiny person remains fully clothed in modest everyday clothing.",
+    "Ensure realistic hand anatomy with exactly five fingers.",
+    "All mechanical movements must appear physically believable.",
+    "Use smooth transitions without flickering or sudden object changes."
+  ],
+  "negative_prompt": [
+    "Cartoon appearance",
+    "Unrealistic CGI look",
+    "Nudity",
+    "Distorted objects",
+    "Extra fingers",
+    "Deformed hands",
+    "Inconsistent characters",
+    "Changing clothing",
+    "Floating objects except the balloon",
+    "Flickering lights",
+    "Unnatural camera movements",
+    "Text",
+    "Logos",
+    "Watermarks
+```
+
+</details>
+
 <a id="x-2058058848553128352"></a>
 ### Samsung Galaxy S26 Night City Ad
 
@@ -1716,6 +1805,50 @@ Extremely elegant and emotional, hyper-realistic radiant healthy skin, soft natu
 
 ```text
 keep changing the bag continuously (s-1-click), and change the background color along with the bag (s-1-click).
+```
+
+</details>
+
+<a id="x-2128779158939721858"></a>
+### Two Women Duel On A European Street
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128779158939721858&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="../previews/x-2128779158939721858.jpg" width="260" alt="Two Women Duel On A European Street" title="Two Women Duel On A European Street"></a>
+
+[@AaqibVx](https://x.com/AaqibVx/status/2128779158939721858) · **[Try on Freebeat →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128779158939721858&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a breathtaking 20-second ultra-photorealistic cinematic martial arts action sequence featuring two beautiful, athletic young women facing off in an elegant old European street.
+
+**VISUAL STYLE:** Shot on ARRI ALEXA 65,  anamorphic cinema lenses, breathtaking Hollywood action-film cinematography, photorealistic skin textures, realistic human anatomy, physically accurate movements, premium cinematic color grading, subtle 35mm film grain, natural motion blur, rich visual detail, Dolby Vision HDR.
+
+**ASPECT RATIO:** 16:9 widescreen, full cinematic composition.
+
+**BACKGROUND & ATMOSPHERE:** A beautiful vintage European street with aged stone architecture, old wooden windows, antique street lamps, cobblestone pavement and softly glowing warm lights. Light golden afternoon sunlight, gentle atmospheric haze, subtle floating dust particles and a slightly wet reflective street. Soft cream, champagne, muted olive and warm amber color palette. Elegant nostalgic vintage-film atmosphere. Bright, sophisticated and visually rich — absolutely NO dark backgrounds, NO neon lights, NO cyberpunk aesthetics.
+
+**CHARACTERS:** Two distinct young women with different hairstyles and stylish premium vintage-inspired outfits. One wears a fitted burgundy leather jacket, the other wears an elegant cream-colored jacket with dark trousers. Both have athletic, realistic body proportions and confident expressions. Preserve consistent faces, clothing and physical appearance throughout the entire sequence.
+
+**0.0–4.0 SECONDS — THE ICONIC FACE-OFF**
+
+Begin with an extreme low-angle cinematic tracking shot. Both women stand several feet apart in the middle of the vintage street. A gentle breeze moves their hair and clothing. One slowly rolls her shoulders while the other gives a confident half-smile. Camera slowly pushes forward between them. Their eyes remain locked. Beautiful golden sunlight illuminates their faces. Tension builds without dialogue.
+
+**4.0–8.0 SECONDS — FIRST EXPLOSIVE EXCHANGE**
+
+Suddenly, one launches forward with a powerful punch. The other narrowly dodges, grabs her opponent's arm and counters with a perfectly choreographed spinning kick. Switch between dramatic close-ups and smooth side-tracking shots. Capture realistic body mechanics, flying hair and subtle dust rising from the cobblestones. Use brief cinematic slow motion at the moment of impact.
+
+**8.0–12.0 SECONDS — MASTERCLASS COMBAT**
+
+A breathtaking overhead camera transition reveals both fighters moving around each other. Fast, precise punches, blocks, elegant kicks and athletic evasions. One attempts a spinning back kick, but the other catches the movement and redirects it. Camera smoothly transitions into a 180-degree orbit. Their shadows stretch across the sunlit vintage street.
+
+**12.0–16.0 SECONDS — THE FINAL SHOWDOWN**
+
+The camera drops into a dramatic ground-level tracking shot. Both women charge toward each other. A rapid sequence of perfectly timed blocks, punches and counterattacks. One performs an impressive jumping spinning kick. The other ducks at the last possible moment and delivers a powerful controlled counter. Dust particles and sunlight create a spectacular cinematic visual.
+
+**16.0–20.0 SECONDS — ICONIC ENDING**
+
+Suddenly transition into breathtaking slow motion. One final perfectly choreographed strike connects, sending the opponent safely onto the cobblestone pavement. No blood, no gore. The camera makes a dramatic slow 180-degree orbit around the standing woman. She calmly adjusts her burgundy jacket, lifts her chin and gives a subtle confident smirk. Her hair moves gently in the golden breeze. End with a powerful low-angle hero shot, warm vintage sunlight illuminating her face.
 ```
 
 </details>

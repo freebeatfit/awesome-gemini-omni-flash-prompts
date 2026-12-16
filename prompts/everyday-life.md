@@ -18,6 +18,73 @@ The video shows items of the alphabet. An unusual item starting with each letter
 
 </details>
 
+<a id="x-2128369138146177318"></a>
+### A Podcast Style AI Influencer
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128369138146177318&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="../previews/x-2128369138146177318.jpg" width="260" alt="A Podcast Style AI Influencer" title="A Podcast Style AI Influencer"></a>
+
+[@RikkiAje__](https://x.com/RikkiAje__/status/2128369138146177318) · **[Try on Freebeat →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128369138146177318&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+“Create a hyper-realistic podcast style video featuring the woman from {image1}.
+
+Use {image1} as the exclusive character identity reference. Strictly preserve her facial features, hairstyle, skin tone and physical characteristics throughout the entire video.
+
+SCENE & BACKGROUND:
+
+She is casually sitting on a director chair. Solid red backdrop
+
+PERFORMANCE:
+
+She speaks naturally, as if sharing something interesting with a close friend. Her personality is expressive, charismatic, confident and slightly playful.
+
+Include frequent eyebrow movements, natural blinking, subtle eye widening, spontaneous smiles, head tilts, small nods and occasional glances away from the camera.
+
+With her free hand, she makes natural pinching gestures, open-palm movements, subtle pointing and expressive hand movements synchronized with her words.
+
+Her head, shoulders and upper body remain naturally animated. Avoid static posture, repetitive gestures and robotic movements.
+
+CAMERA & LIGHTING:
+
+Authentic Camera recording, vertical 9:16, medium-wide seated framing showing her head, upper body, hands and raised knee.
+
+Position the camera at eye level.
+
+Use warm lighting, realistic skin texture, visible pores, natural shadows, subtle low-light noise.
+
+EXACT SCRIPT:
+
+“{script}”
+
+VOICE & DELIVERY:
+
+Generate a new, realistic female voice with natural conversational pacing, dynamic intonation, subtle breaths and spontaneous pitch variations.
+
+She must sound like she’s casually talking to a friend, not reading a script or recording an advertisement.
+
+Synchronize facial expressions, eyebrow movements, hand gestures and emotional intensity with the meaning of the script.
+
+STRICT REQUIREMENTS:
+
+Speak only the provided script, word for word.
+Start speaking immediately.
+Accurate lip sync.
+No invented, repeated or skipped words.
+No on-screen text, subtitles or captions.
+No cuts, transitions, graphics or B-roll.
+No background music.
+No beauty filters or artificial skin smoothing.
+No identity drift or distorted hands.
+No exaggerated acting.
+
+The result must feel like an authentic, professional podcast.
+```
+
+</details>
+
 <a id="x-2093721706204639272"></a>
 ### Ex Girlfriend Sassy Desk Reveal
 

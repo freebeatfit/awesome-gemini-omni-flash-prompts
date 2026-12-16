@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=google-omni-skateboard-motion-fx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/google-omni-skateboard-motion-fx.jpg" width="240" alt="Animated Motion Effects on a Skateboard" title="Animated Motion Effects on a Skateboard"></a> <a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2087412312118550875&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2087412312118550875.jpg" width="240" alt="Miniature Countryside House Timelapse Build" title="Miniature Countryside House Timelapse Build"></a> <a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2062925430290526486&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2062925430290526486.jpg" width="240" alt="Word By Word Text Animation" title="Word By Word Text Animation"></a></p>
 <p align="center"><a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2094760813794111843&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2094760813794111843.jpg" width="240" alt="Coconut Water Storyboard Commercial" title="Coconut Water Storyboard Commercial"></a> <a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2060068841573498998&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2060068841573498998.jpg" width="240" alt="Pulp Fiction Sims Style" title="Pulp Fiction Sims Style"></a> <a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=google-omni-alphabet-items-montage&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/google-omni-alphabet-items-montage.jpg" width="240" alt="Rapid-Fire A-to-Z Alphabet Items Montage" title="Rapid-Fire A-to-Z Alphabet Items Montage"></a></p>
 
-**92 人のクリエイターによる 214 件のプロンプトを毎日更新**
+**93 人のクリエイターによる 220 件のプロンプトを毎日更新**
 
 **[▶ 今すぐ動画を作る →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
 
@@ -27,11 +27,11 @@ Google DeepMind の **Gemini Omni 1.2 Flash** は、**ネイティブ音声・�
 - [ミュージックビデオ・パフォーマンス](#music-videos) (7)
 - [アクション・冒険](#action) (19)
 - [短編映画](#short-films) (13)
-- [アニメ・ファンタジー](#animation) (35)
-- [広告・ファッション](#ads-fashion) (64)
+- [アニメ・ファンタジー](#animation) (37)
+- [広告・ファッション](#ads-fashion) (66)
 - [会話・コメディ](#dialogue-comedy) (9)
-- [日常](#everyday-life) (22)
-- [カメラワーク・エフェクト](#camera-effects) (45)
+- [日常](#everyday-life) (23)
+- [カメラワーク・エフェクト](#camera-effects) (46)
 - [スキルとしてインストール](#install-as-a-skill)
 - [プロンプトを追加](#add-a-prompt)
 
@@ -1056,6 +1056,45 @@ A realistic hand slowly squeezes a sleek metallic tube with a polished nozzle. I
 ```
 
 [プロンプト全文を見る](prompts/animation.md#x-2085559452481261606)
+
+</details>
+
+<a id="x-2128857952022860151"></a>
+### A Microscopic Spore Builds A Fungal City
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128857952022860151&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2128857952022860151.jpg" width="260" alt="A Microscopic Spore Builds A Fungal City" title="A Microscopic Spore Builds A Fungal City"></a>
+
+[@MrDasCreates](https://x.com/MrDasCreates/status/2128857952022860151) · **[Freebeat で試す →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128857952022860151&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+{
+ "duration": "15 seconds",
+ "aspect_ratio": "16:9",…
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2128857952022860151)
+
+</details>
+
+<a id="x-2129837178108915844"></a>
+### Golden Liquid Repairs A Miniature Opera
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2129837178108915844&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2129837178108915844.jpg" width="260" alt="Golden Liquid Repairs A Miniature Opera" title="Golden Liquid Repairs A Miniature Opera"></a>
+
+[@Fujimoto_hina](https://x.com/Fujimoto_hina/status/2129837178108915844) · **[Freebeat で試す →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2129837178108915844&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+{
+  "prompt": "Ultra-realistic cinematic miniature world, vertical 9:16, 10 seconds. A beautifully detailed miniature grand European opera house in an old square at dusk, featuring marble columns, a stained-glass dome, and a red-carpet staircase. The…
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2129837178108915844)
 
 </details>
 
@@ -2254,6 +2293,26 @@ A high-fashion editorial stor…
 
 </details>
 
+<a id="x-2130323335791952280"></a>
+### A Miniature Amusement Park Restored
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2130323335791952280&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2130323335791952280.jpg" width="260" alt="A Miniature Amusement Park Restored" title="A Miniature Amusement Park Restored"></a>
+
+[@Fujimoto_hina](https://x.com/Fujimoto_hina/status/2130323335791952280) · **[Freebeat で試す →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2130323335791952280&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+{
+  "format": "vertical 9:16",
+  "duration": "10 seconds",…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2130323335791952280)
+
+</details>
+
 <a id="x-2058058848553128352"></a>
 ### Samsung Galaxy S26 Night City Ad
 
@@ -2341,6 +2400,26 @@ keep changing the bag continuously (s-1-click), and change the background color 
 ```
 
 [プロンプト全文を見る](prompts/ads-fashion.md#x-2060363276987388233)
+
+</details>
+
+<a id="x-2128779158939721858"></a>
+### Two Women Duel On A European Street
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128779158939721858&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2128779158939721858.jpg" width="260" alt="Two Women Duel On A European Street" title="Two Women Duel On A European Street"></a>
+
+[@AaqibVx](https://x.com/AaqibVx/status/2128779158939721858) · **[Freebeat で試す →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128779158939721858&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a breathtaking 20-second ultra-photorealistic cinematic martial arts action sequence featuring two beautiful, athletic young women facing off in an elegant old European street.
+
+**VISUAL STYLE:** Shot on ARRI ALEXA 65,  anamorphic cinema lense…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2128779158939721858)
 
 </details>
 
@@ -2818,6 +2897,26 @@ The video shows items of the alphabet. An unusual item starting with each letter
 ```
 
 [プロンプト全文を見る](prompts/everyday-life.md#google-omni-alphabet-items-montage)
+
+</details>
+
+<a id="x-2128369138146177318"></a>
+### A Podcast Style AI Influencer
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128369138146177318&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2128369138146177318.jpg" width="260" alt="A Podcast Style AI Influencer" title="A Podcast Style AI Influencer"></a>
+
+[@RikkiAje__](https://x.com/RikkiAje__/status/2128369138146177318) · **[Freebeat で試す →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128369138146177318&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+“Create a hyper-realistic podcast style video featuring the woman from {image1}.
+
+Use {image1} as the exclusive character identity reference. Strictly preserve her facial features, hairstyle, skin tone and physical characteristics throughout the enti…
+```
+
+[プロンプト全文を見る](prompts/everyday-life.md#x-2128369138146177318)
 
 </details>
 
@@ -3879,6 +3978,24 @@ Ultra-realistic cinematic video set inside a beautiful Indian temple during the 
 ```
 
 [プロンプト全文を見る](prompts/camera-effects.md#x-2067639920051761445)
+
+</details>
+
+<a id="x-2094545769504072098"></a>
+### Smart Home Interface Transformation Sequence
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2094545769504072098&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2094545769504072098.jpg" width="260" alt="Smart Home Interface Transformation Sequence" title="Smart Home Interface Transformation Sequence"></a>
+
+[@meAsifAi](https://x.com/meAsifAi/status/2094545769504072098) · **[Freebeat で試す →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2094545769504072098&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a 10-second cinematic smart-home transformation video based strictly on the storyboard. Preserve the exact same modern A-frame house, architecture, proportions and frontal composition throughout. First-person POV. Male hands wearing matte blac…
+```
+
+[プロンプト全文を見る](prompts/camera-effects.md#x-2094545769504072098)
 
 </details>
 

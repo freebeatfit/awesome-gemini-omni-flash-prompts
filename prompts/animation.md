@@ -434,6 +434,111 @@ Negative Prompt: Low quality, cartoon, anime, low detail, plastic appearance, gr
 
 </details>
 
+<a id="x-2128857952022860151"></a>
+### A Microscopic Spore Builds A Fungal City
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128857952022860151&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="../previews/x-2128857952022860151.jpg" width="260" alt="A Microscopic Spore Builds A Fungal City" title="A Microscopic Spore Builds A Fungal City"></a>
+
+[@MrDasCreates](https://x.com/MrDasCreates/status/2128857952022860151) · **[Try on Freebeat →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2128857952022860151&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+{
+ "duration": "15 seconds",
+ "aspect_ratio": "16:9",
+ "style": "ultra-photorealistic cinematic macro surrealism with delicate volumetric lighting and extreme shallow depth of field",
+ "camera": {
+ "style": "slow floating macro drone mixed with intimate extreme close-ups",
+ "depth_of_field": "very shallow with creamy bokeh and occasional focus pulls",
+ "movement": "gentle orbits, subtle push-ins, and slow rises"
+ },
+ "environment": {
+ "setting": "a single weathered wooden tabletop under soft dawn light, with scattered moss, dew, and a few tiny pebbles",
+ "atmosphere": "fine morning mist, floating dust motes, subtle light rays through nearby window"
+ },
+ "main_subject": "a single microscopic glowing spore resting on a patch of moss that rapidly grows into an intricate miniature bioluminescent fungal city",
+ "timeline": [
+ {
+ "time": "0-3s",
+ "scene": "Extreme macro of a tiny translucent spore sitting on damp moss. Soft dawn light catches the wood grain and dew droplets.",
+ "action": "The spore pulses with warm amber-gold light. Fine mycelium threads of light begin spreading outward across the moss like living circuitry.",
+ "camera": "Slow high-angle macro orbit around the spore."
+ },
+ {
+ "time": "3-6s",
+ "scene": "The mycelium rises and branches into delicate translucent fungal towers, arches, and bridges no taller than a few centimeters.",
+ "action": "Structures assemble with liquid elegance into a miniature city of living light. Soft glowing spores drift between the towers like fireflies.",
+ "camera": "Smooth descending push-in through the growing architecture."
+ },
+ {
+ "time": "6-10s",
+ "scene": "The fungal city is fully formed and alive. Tiny luminous humanoid figures made of pure light walk along the moss bridges and glowing pathways.",
+ "action": "A central mushroom spire opens like a flower, releasing a slow cascade of floating orbs of light. The entire city gently breathes and pulses.",
+ "camera": "Gentle forward tracking shot at miniature human height through the glowing streets."
+ },
+ {
+ "time": "10-13s",
+ "scene": "The city begins to gently dissolve.",
+ "action": "Towers break into thousands of floating luminous spores and crystalline fragments that rise and rearrange into a slowly rotating geometric mandala hovering above the moss.",
+ "camera": "Pulling back and tilting upward to follow the ascending fragments."
+ },
+ {
+ "time": "13-15s",
+ "scene": "Final wide macro shot of the now-quiet mossy wooden surface at dawn.",
+ "action": "The last spores merge into one bright, slowly rising star-like particle that drifts upward and out of frame. Only faint residual glowing lines remain on the moss.",
+ "camera": "Locked wide establishing macro shot with a very slow upward tilt."
+ }
+ ],
+ "lighting": {
+ "style": "cinematic volumetric and bioluminescent",
+ "effects": [
+ "soft amber, gold, and teal glows",
+ "god rays through fungal structures",
+ "delicate lens flares",
+ "natural dawn ambient light with warm-to-cool transition"
+ ]
+ },
+ "motion": {
+ "style": "smooth, ethereal, and weightless",
+ "physics": "organic growth with elegant, almost liquid movement",
+ "feel": "intimate, dreamlike, and contemplative"
+ },
+ "final_frame": {
+ "subject": "quiet mossy wooden tabletop under dawn light with one bright particle drifting upward",
+ "composition": "wide cinematic macro establishing shot",
+ "hold": "brief peaceful hold"
+ }
+}
+```
+
+</details>
+
+<a id="x-2129837178108915844"></a>
+### Golden Liquid Repairs A Miniature Opera
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2129837178108915844&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="../previews/x-2129837178108915844.jpg" width="260" alt="Golden Liquid Repairs A Miniature Opera" title="Golden Liquid Repairs A Miniature Opera"></a>
+
+[@Fujimoto_hina](https://x.com/Fujimoto_hina/status/2129837178108915844) · **[Try on Freebeat →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2129837178108915844&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+{
+  "prompt": "Ultra-realistic cinematic miniature world, vertical 9:16, 10 seconds. A beautifully detailed miniature grand European opera house in an old square at dusk, featuring marble columns, a stained-glass dome, and a red-carpet staircase. The building is severely damaged, with shattered pillars, a broken dome, massive cracks, and dust in the air. Tiny orchestra musicians in black formal suits and elegant guests stand heartbroken among the ruins. A tiny conductor in a consistent black suit holds his baton, staring at the destruction.\n\n0:00-0:03 — HOOK: Immediately, a giant realistic human hand enters holding a fine gold-tipped dropper filled with glowing liquid gold. Extreme macro close-up as the hand traces the largest crack across the marble facade. Molten gold flows into the crack, illuminating it with brilliant golden light. The tiny crowd gasps and looks up in amazement.\n\n0:03-0:07 — RESTORATION: The hand smoothly moves across the opera house, filling every crack with glowing golden veins. Fallen marble pillars rise and reconnect perfectly. The shattered stained-glass dome reassembles piece by piece with beautiful golden seams. Dust transforms into floating golden sparks. Tiny musicians rush up the red-carpet staircase carrying their instruments.\n\n0:07-0:10 — REVEAL: The camera rapidly pulls back, revealing the completely restored grand opera house glowing with golden veins beneath a deep blue twilight sky. Warm light shines through every window. The tiny conductor in his black suit raises his baton at the entrance. The crowd bows toward the giant hand. The hand gently taps the roof with one finger, releasing a spectacular golden ripple that spreads across the entire square.\n\nVISUAL STYLE: Hyper-realistic handcrafted miniature diorama, extreme macro photography, cinematic depth of field, tilt-shift lens, luxury cinematic lighting, glowing liquid gold, polished marble textures, realistic stained-glass reflections, intricate miniature details, photorealistic human hand and natural skin texture, smooth cinematic camera movements, emotional and elegant atmosphere.\n\nCONSISTENCY: Maintain identical miniature scale, architecture, character appearances, and realistic hand proportions throughout. Keep the conductor consistently dressed in a black formal suit. Ensure physically believable restoration, smooth transitions, and continuous golden light effects. No cartoon style, no text, no logos, no distorted objects, no extra fingers, no flickering.",
+  "negative_prompt": "Cartoon, anime, low resolution, unrealistic textures, oversized miniature people, inconsistent scale, changing character outfits, deformed hands, extra fingers, missing fingers, floating objects, flickering, unstable architecture, random camera cuts, blurry details, text, subtitles, logos, watermark.",
+  "aspect_ratio": "9:16",
+  "duration": "10 seconds",
+  "style": "Ultra-realistic cinematic miniature diorama",
+  "camera": "Macro close-up transitioning into a fast cinematic pullback",
+  "lighting": "Golden restoration glow with deep blue twilight ambience"
+}
+```
+
+</details>
+
 <a id="x-2098390370854002711"></a>
 ### Ant-Sized Grocery Store
 

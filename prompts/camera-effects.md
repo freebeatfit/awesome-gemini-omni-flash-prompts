@@ -935,6 +935,22 @@ Lord Shiva slowly opens his glowing eyes. Temple bells ring louder. The surround
 
 </details>
 
+<a id="x-2094545769504072098"></a>
+### Smart Home Interface Transformation Sequence
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2094545769504072098&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="../previews/x-2094545769504072098.jpg" width="260" alt="Smart Home Interface Transformation Sequence" title="Smart Home Interface Transformation Sequence"></a>
+
+[@meAsifAi](https://x.com/meAsifAi/status/2094545769504072098) · **[Try on Freebeat →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2094545769504072098&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 10-second cinematic smart-home transformation video based strictly on the storyboard. Preserve the exact same modern A-frame house, architecture, proportions and frontal composition throughout. First-person POV. Male hands wearing matte black gloves interact with a floating futuristic interface on the left. The interface contains icons and visual controls only, absolutely no text, letters or numbers. Smooth premium animation, photorealistic environment, realistic weather physics, cinematic lighting.  00:00–00:01.5 — INTERFACE APPEARS The house stands centered against a pure dark background with all interior lights OFF. From the left edge, a large elegant semi-transparent glass smart-home interface smoothly slides into frame. Minimal glowing icons for house controls, lighting, weather and environment. Two black-gloved male hands rise naturally into the foreground.  00:01.5–00:03 — LIGHTS ON The right hand reaches toward the interface and taps the glowing light icon. Immediately, warm amber lights smoothly switch on throughout the house. Windows, living room, upper floor and exterior facade lights illuminate sequentially. Warm reflections appear naturally on the glass.  00:03–00:05 — SNOW MODE The hand swipes to the weather controls and taps a snowflake icon. The environment smoothly transforms around the house: snow-covered ground and dense snowy forest materialize from the darkness. Snow accumulates naturally on the roof and terrace, while soft snowflakes begin falling through the scene. The house itself never changes.  00:05–00:07 — FOREST MODE The hand performs another smooth swipe and selects a forest/tree icon. Snow rapidly melts and disappears while the surrounding environment morphs seamlessly into a lush cinematic green forest. Dense trees, moss, vegetation and wet natural ground grow into view around the same house. Warm interior lights remain ON.  00:07–00:09 — RAIN MODE The gloved finger taps a rain-cloud icon. The forest becomes darker and atmospheric. Heavy realistic rain begins falling, water streams from rooftops, droplets appear on glass surfaces, the terrace and ground become wet and reflective. Warm house lighting creates beautiful golden reflections across the wet environment.  00:09–00:10 — FINAL The hand lowers slightly. The interface remains floating on the left while the illuminated house remains centered in the rainy forest. Subtle interface glow, falling rain and warm reflections continue moving. Hold the premium final composition.  Camera: Stable frontal view with only an extremely subtle cinematic push-in. Smooth continuous transitions, no cuts during environment transformations. Same house and same camera perspective at all times. Photorealistic architecture, physically accurate snow and rain, premium futuristic UI, realistic black-gloved hands, no people, no text, no logos.
+```
+
+</details>
+
 <a id="x-2100233714345160937"></a>
 ### Unexpected First-Frame Transformation
 
