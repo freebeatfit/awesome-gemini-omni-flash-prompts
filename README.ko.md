@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=google-omni-skateboard-motion-fx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/google-omni-skateboard-motion-fx.jpg" width="240" alt="Animated Motion Effects on a Skateboard" title="Animated Motion Effects on a Skateboard"></a> <a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2087412312118550875&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2087412312118550875.jpg" width="240" alt="Miniature Countryside House Timelapse Build" title="Miniature Countryside House Timelapse Build"></a> <a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2062925430290526486&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2062925430290526486.jpg" width="240" alt="Word By Word Text Animation" title="Word By Word Text Animation"></a></p>
 <p align="center"><a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2094760813794111843&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2094760813794111843.jpg" width="240" alt="Coconut Water Storyboard Commercial" title="Coconut Water Storyboard Commercial"></a> <a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2060068841573498998&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2060068841573498998.jpg" width="240" alt="Pulp Fiction Sims Style" title="Pulp Fiction Sims Style"></a> <a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=google-omni-alphabet-items-montage&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/google-omni-alphabet-items-montage.jpg" width="240" alt="Rapid-Fire A-to-Z Alphabet Items Montage" title="Rapid-Fire A-to-Z Alphabet Items Montage"></a></p>
 
-**크리에이터 93명의 프롬프트 220개, 매일 업데이트**
+**크리에이터 94명의 프롬프트 221개, 매일 업데이트**
 
 **[▶ 지금 영상 만들기 →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
 
@@ -27,7 +27,7 @@ Google DeepMind의 **Gemini Omni 1.2 Flash**는 **네이티브 사운드, 연속
 - [뮤직비디오와 공연](#music-videos) (7)
 - [액션과 모험](#action) (19)
 - [단편 영화](#short-films) (13)
-- [애니메이션과 판타지](#animation) (37)
+- [애니메이션과 판타지](#animation) (38)
 - [광고와 패션](#ads-fashion) (66)
 - [대화와 코미디](#dialogue-comedy) (9)
 - [일상](#everyday-life) (23)
@@ -1224,6 +1224,26 @@ Ultra-realistic cinematic 10-second video, a young handsome man sits alone in a 
 ```
 
 [전체 프롬프트 보기](prompts/animation.md#x-2102266601701814615)
+
+</details>
+
+<a id="x-2132825472740552882"></a>
+### Tiny World Endless Imagination
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2132825472740552882&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="previews/x-2132825472740552882.jpg" width="260" alt="Tiny World Endless Imagination" title="Tiny World Endless Imagination"></a>
+
+[@PromptUniverse7](https://x.com/PromptUniverse7/status/2132825472740552882) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2132825472740552882&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an ultra-realistic cinematic 3D miniature-world animation.
+
+THE WATERFALL HAS STOPPED:…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2132825472740552882)
 
 </details>
 

@@ -719,6 +719,47 @@ Ultra-realistic cinematic 10-second video, a young handsome man sits alone in a 
 
 </details>
 
+<a id="x-2132825472740552882"></a>
+### Tiny World Endless Imagination
+
+<a href="https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2132825472740552882&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=gemini_omni_flash"><img src="../previews/x-2132825472740552882.jpg" width="260" alt="Tiny World Endless Imagination" title="Tiny World Endless Imagination"></a>
+
+[@PromptUniverse7](https://x.com/PromptUniverse7/status/2132825472740552882) · **[Try on Freebeat →](https://freebeat.ai/gemini-omni-flash-ai-video-generator?prompt_id=x-2132825472740552882&utm_source=github&utm_medium=awesome_repo&utm_campaign=gemini_omni_flash)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create an ultra-realistic cinematic 3D miniature-world animation.
+
+THE WATERFALL HAS STOPPED:
+
+Show a beautiful miniature mountain village where a once-powerful waterfall has completely dried up. Tiny villagers stand beside an empty river, looking worried. Cracked soil and dry miniature plants create an emotional atmosphere.
+
+SCENE 1 – FINDING THE BLOCKAGE:
+
+A gigantic realistic human hand enters holding a tiny metal digging tool. Carefully removes small stones blocking the miniature mountain water channel.
+
+SCENE 2 – REBUILDING THE WATER CHANNEL:
+
+The hand places tiny smooth river stones along the stream and carefully creates a natural water pathway. Tiny villagers help carry miniature pebbles.
+
+SCENE 3 – BRINGING BACK THE WATER:
+
+A transparent glass pipette releases clear water into the newly created channel. Water flows naturally between the miniature stones, creating realistic ripples and tiny waterfalls.
+
+SCENE 4 – THE MAGICAL FINAL REVEAL:
+
+The entire miniature waterfall comes alive. Tiny plants turn green, flowers bloom and villagers celebrate beside the flowing river.
+
+VISUAL STYLE:
+Ultra-realistic handcrafted miniature landscape, cinematic macro photography, realistic flowing water simulation, detailed rocks and moss, adorable tiny clay characters, realistic giant hand, natural sunlight, shallow depth of field, 4K.
+
+Vertical 9:16, 35–45 seconds, strong opening hook, satisfying restoration, beautiful cinematic reveal, relaxing water ASMR, seamless transitions, consistent character proportions, no dialogue, no text.
+```
+
+</details>
+
 <a id="x-2117051565462687867"></a>
 ### Octopus Taste Test With Glass Chopsticks
 
